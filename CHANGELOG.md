@@ -3,6 +3,7 @@
 ## Unreleased
 
 - **G-CPA and G-ITA notes updated (2026-12-03).** G-CPA: sections re-read from the Gazette text and added to the provisions (ss.2(7), 2(22), 2(33), 2(42), 38(4), 84-85); the note now records the limits found in the text (free services, economic loss, commercial purpose, whether AI software is a 'product'), and warns that the number 'S.O. 2351(E)' is unchecked, since a 2026 Labour notification carries the same number. G-ITA: the note records that the Jan Vishwas Act, 2023 was read; it amends other sections and none of those cited, and its commencement is unchecked. Statuses unchanged.
+- **ANI v OpenAI record checked against the judgment (2026-12-03).** G-J-ANI now links to the Delhi High Court judgment (135 pages, pronounced 24.07.2026) and is marked verified. The summary uses the court's wording (Section 52(1)(a)). The unconfirmed neutral citation 2026:DHC:5900 is no longer relied on.
 - **Daily check skips more foreign stories (2026-11-21).** Headlines about the UK ("united kingdom", England, London), SpaceX or Grok, and JPMorgan, Chase, Citi, Goldman or Wells Fargo no longer count as Indian just because an Indian outlet carried them (week of 2026-11-14 picked a UK Grok lawsuit and two US bank breaches).
 - **Daily check clears its own conflicts (2026-11-17).** When another change is merged first, a week's pull request can
   conflict (its page files are rebuilt from older code).
