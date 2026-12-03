@@ -4,7 +4,7 @@
     "version": "0.3.1",
     "created": "2026-10-22",
     "checked": "2026-10-22",
-    "updated": "2026-11-09",
+    "updated": "2026-12-03",
     "maintainer": "Krunal Maheshwari, Advocate (Bar Council of Gujarat), AI governance researcher",
     "contact_email": "krunal.maheshwari@gmail.com",
     "status": "Pilot seed. All codings were drafted with AI assistance and are unreviewed unless marked otherwise.",
@@ -1290,10 +1290,10 @@
         "6.3"
       ],
       "provisions": "Copyright Act ss.14, 52(1)(a); jurisdiction over foreign servers",
-      "summary": "Prima facie: Delhi courts have jurisdiction; storing works for training falls within fair dealing; no substantial reproduction shown in outputs. Findings are interim only.",
-      "url": "https://blog.ipleaders.in/ani-v-openai-ai-training-copyright-ruling/",
-      "verified": "partial",
-      "note": "Partly checked on 2026-11-01 against two official orders on the Delhi High Court portal. Order of 24.07.2026 (downloadOrderbByDate/CS(COMM)/1028/2024/24-07-2026): Justice Amit Bansal; I.A. 45300/2024 'decided' through a separate judgment pronounced that day; suit listed on 11 September 2026. Order of 27.07.2026: corrects a citation in paragraph 80 of that judgment. Still missing for 'yes': the judgment itself (holding on jurisdiction, fair dealing and outputs) and the neutral citation 2026:DHC:5900, which rest on the iPleaders summary at the url."
+      "summary": "Prima facie: Delhi courts have jurisdiction; storing works for training falls under Section 52(1)(a) of the Copyright Act; no substantial reproduction shown in outputs. Findings are interim only.",
+      "url": "https://delhihighcourt.nic.in/app/showFileJudgment/ABL24072026SC10282024_171649.pdf",
+      "verified": "yes",
+      "note": "Checked against the judgment itself (Justice Amit Bansal, pronounced 24.07.2026, reserved 27.03.2026; 135 pages, on the Delhi High Court site at the url) together with the order of 27.07.2026 that corrects paragraph 80 (the copy read carries the corrected paragraph 80). The file read was a 137-page PDF (2-page order of 27.07.2026 plus the 135-page judgment; SHA-256 starts 155c6546 and ends 9cac). The three holdings in the summary match the judgment (paragraph references 48/55, 124-125, 256/271 and 270/272-274), and all are interim, prima facie findings on I.A. 45300/2024; the suit was listed on 11 September 2026. The earlier note cited a neutral citation 2026:DHC:5900 from a secondary summary; it does not appear in the judgment text read and is not relied on. Research material, not legal advice."
     },
     {
       "id": "G-CERTIN-AIAUD",
