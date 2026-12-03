@@ -170,7 +170,8 @@ class Tests(unittest.TestCase):
     def test_models_first_set(self):
         m = self.models["models"]
         self.assertTrue(10 <= len(m) <= 15)
-        self.assertTrue(all(x["review"] == "unreviewed" for x in m))
+        # Reviewed by the maintainer on 2026-12-03, with the reviewer and the date recorded
+        self.assertTrue(all(x["review"] == "human_reviewed" and x["reviewed_by"].startswith("Krunal Maheshwari") and x["reviewed_on"] == "2026-12-03" for x in m))
         # The three METR reports from global evidence are all used
         self.assertEqual({t["report"] for x in m for t in x["tests"] if t.get("report")}, {"TR-001", "TR-002", "TR-003"})
 
@@ -191,7 +192,7 @@ class Tests(unittest.TestCase):
         self.rejects_models(d, "needs a release_source")
 
     def test_model_cannot_be_reviewed_without_reviewer(self):
-        d = copy.deepcopy(self.models); d["models"][0]["review"] = "human_reviewed"
+        d = copy.deepcopy(self.models); d["models"][0]["review"] = "human_reviewed"; d["models"][0].pop("reviewed_by")
         self.rejects_models(d, "a reviewed model needs reviewed_by")
 
     def test_document_kind(self):
