@@ -63,6 +63,7 @@
     "G-ICMR": ["ICMR", "Indian Council of Medical Research"],
     "G-TEC": ["Telecommunication Engineering Centre", "TEC Standard"],
     "G-ECI-24": ["Election Commission of India", "ECI"],
+    "G-ECI-JAN25": ["Election Commission of India", "ECI", "labelling synthetic"],
     "G-ECI-25": ["Election Commission of India", "ECI"],
     "G-J-ANIL": ["Anil Kapoor"],
     "G-J-ARIJIT": ["Arijit Singh"],
