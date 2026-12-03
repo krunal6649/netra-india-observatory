@@ -15,7 +15,7 @@ repository-code: "https://github.com/krunal6649/netra-india-observatory"
 url: "https://krunal6649.github.io/netra-india-observatory/"
 abstract: >-
   An open record of AI harms in India, the Indian laws that may apply to them, and the authorities that can act.
-  Version 0.3 holds 22 documented Indian incidents (all reviewed by the maintainer, each with an unreviewed AI-role
+  Version 0.3 holds 23 documented Indian incidents (22 reviewed by the maintainer, 1 not yet reviewed, each with an unreviewed AI-role
   assessment), 28 laws, rules, advisories and
   court orders (17 fully verified against official texts, 11 partly verified), 18 risks quoted from Indian government
   frameworks, 28 measures, 6 governance gaps, a directory of 391 Union and state bodies, 12 AI model cards (unreviewed)
