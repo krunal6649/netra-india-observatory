@@ -255,7 +255,7 @@ class Tests(unittest.TestCase):
         self.assertEqual(nos("G-ITR26"), ["G.S.R. 120(E)"])
         self.assertEqual(nos("G-DPDP"), ["G.S.R. 843(E)"])
         self.assertEqual(nos("G-DPDPR"), ["G.S.R. 846(E)"])
-        self.assertEqual(self.ins(self.india, "G-CPA")["verified"], "partial")
+        self.assertEqual(self.ins(self.india, "G-CPA")["verified"], "yes")  # Act text from the Gazette; commencement dates checked 2026-12-03 (S.O. 2351(E), 2421(E)), see its note
         # Rule 3 was read in full in MeitY's consolidated text on 2026-12-03
         self.assertEqual(self.ins(self.india, "G-ITR21")["verified"], "yes")
         self.assertEqual(self.ins(self.india, "G-ITA")["verified"], "yes")

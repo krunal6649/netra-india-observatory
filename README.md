@@ -145,7 +145,7 @@ The one-page version is in [docs/framework.md](docs/framework.md).
 | Part | Review status |
 |---|---|
 | Incidents (23) | 22 reviewed by the maintainer, Krunal Maheshwari, on 2026-10-25; IN-INC-23 not yet reviewed |
-| Laws, rules, advisories, court orders (35) | 33 verified against official texts; 2 partly verified, each saying what is missing |
+| Laws, rules, advisories, court orders (35) | 34 verified against official texts; 1 partly verified, each saying what is missing |
 | Risks (18), measures (28) | Quoted or summarised from the cited instruments, with location |
 | Directory (391 bodies) | 32 official links checked by the maintainer |
 | AI model cards (12) | Unreviewed |
