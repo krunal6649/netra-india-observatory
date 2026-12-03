@@ -815,11 +815,11 @@
       "domains": [
         "6.3"
       ],
-      "provisions": "s.14 reproduction right; s.52(1)(a) fair dealing (as applied in ANI v OpenAI, 2026)",
+      "provisions": "s.14(a)(i) reproduction right, including storing in any medium by electronic means; s.52(1)(a) fair dealing and its Explanation on electronic storage (as applied in ANI v OpenAI, 2026)",
       "summary": "Governs use of copyrighted works to train AI. Delhi High Court applied fair dealing to training storage at the interim stage in July 2026.",
-      "url": "https://www.indiacode.nic.in/",
-      "verified": "partial",
-      "note": "Commencement date from researcher knowledge; s.52(1)(a) reading from iPleaders summary of ANI v OpenAI."
+      "url": "https://copyright.gov.in/documents/copyright_act_1957.pdf",
+      "verified": "yes",
+      "note": "Checked on 2026-12-03 against the Copyright Office (DPIIT) text of the Act, 52 pages, opened in a browser (857,228 bytes, SHA-256 1defce918d9a51a7d8f49417c93787cf25a1184e98fa0497d3559825db0e908d, server last-modified 22 February 2018). Read: s.1 (Act No. 14 of 1957, 4 June 1957; comes into force on a date the Central Government appoints); s.14(a)(i) 'to reproduce the work in any material form including the storing of it in any medium by electronic means'; s.14(c)(i)(A) the same for artistic works; s.52(1)(a) 'a fair dealing with any work, not being a computer programme' for (i) private or personal use, including research, (ii) criticism or review, (iii) reporting of current events and current affairs, with the Explanation that storing a work in any electronic medium for those purposes, including incidental storage of a computer programme that is not an infringing copy, is not infringement. The commencement date 21 January 1958 is not in that copy; it rests on India Code's page for the Act (Enforcement Date 21-01-1958, notification No. 269 of 21 January 1958, Gazette of India Extraordinary, Part II, sec. 3) and a footnote in the Copyright Office's Rules PDF (S.R.O. No. 269), both seen only as search results, not opened. Not covered: India Code's PDF 'As on the 15th June, 2026' could not be opened (the page did not load, and the fetch tool was refused by its robots.txt), so amendments after 2018 to these sections are unchecked; the Act has other provisions not read; the summary's line on the Delhi High Court rests on the G-J-ANI record, which was checked against the judgment. Research material, not legal advice."
     },
     {
       "id": "G-DPIIT-WP",
