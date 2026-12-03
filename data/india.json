@@ -4493,8 +4493,18 @@
       ],
       "sources": [
         {
+          "title": "IANS via Punjab Kesari (English) – Man arrested in Bengal for threatening traffic cops with AI-generated police identity card",
+          "url": "https://english.punjabkesari.com/india/police-arrest-a-man-for-using-fake-police-identity-card-to-exert-influence",
+          "date": "2026-10-24"
+        },
+        {
           "title": "IANS via MENAFN – Man Arrested In Bengal For Threatening Traffic Cops With AI-Generated Police Identity Card",
           "url": "https://menafn.com/1111858994/Man-Arrested-In-Bengal-For-Threatening-Traffic-Cops-With-AI-Generated-Police-Identity-Card",
+          "date": "2026-10-24"
+        },
+        {
+          "title": "Ei Muhurte (Bengali) – AI দিয়ে ভুয়ো আইডি বানিয়ে পুলিশের উপরই দাদাগিরি! গ্রেফতার অভিযুক্ত",
+          "url": "https://www.eimuhurte.com/state/kolkata/man-arrested-for-using-ai-generated-fake-police-id-in-dumdum/",
           "date": "2026-10-24"
         }
       ],
@@ -4512,14 +4522,15 @@
           "A-COURT"
         ],
         "unknowns": [
-          "The man's name (not given in the report)",
+          "The man's name, age and address (not given in any report found)",
           "Which AI tool made the card",
-          "The exact date (the report says 'Friday night' and was published on Saturday 24 October 2026)",
+          "The exact date (reports say 'Friday night'; 23 October 2026 is NETRA's inference from the 24 October publication date)",
           "Which BNS sections were applied",
           "Whether the card was used before, or anyone helped make it",
-          "Any court order or charge sheet"
+          "The outcome of the Barrackpore court hearing",
+          "Any police press release, FIR or court record"
         ],
-        "overclaim": "The AI use rests on police saying the man allegedly admitted it in questioning, as relayed in one syndicated report. No police statement or court record in the sources confirms how the card was made. The report names no one as guilty; he is arrested, not convicted.",
+        "overclaim": "The AI use rests on the IANS wording that the man allegedly admitted, in questioning, that he made the card with AI. The one on-record quote, from an unnamed senior Barrackpore Police Commissionerate officer, says he used a fake police identity card and tried to exert influence; it does not mention AI. Other outlets repeat the same IANS text or the same admission. No police statement or court record confirms how the card was made. The man is arrested, not convicted.",
         "stages": {
           "S01": "done",
           "S02": "done",
@@ -4543,7 +4554,7 @@
         "assessed_on": "2026-12-03",
         "ai_role": {
           "value": "suspected",
-          "basis": "The report says police said the man allegedly admitted, during questioning, that he made the card with AI. That is an alleged admission relayed by one news agency, not a police or court finding, so it is not marked confirmed."
+          "basis": "IANS reports that the man allegedly admitted, during questioning, that he made the card with AI; Ei Muhurte (Bengali) says the same. The one on-record police quote does not mention AI, and no police statement or court record was found. That is an alleged admission relayed by news reports, not a police or court finding, so it is not marked confirmed."
         },
         "ai_system": {
           "name": "Not named in the report",
@@ -4560,9 +4571,9 @@
         },
         "evidence_provenance": {
           "produced_by": "Dum Dum police and the Barrackpore Police Commissionerate (as quoted)",
-          "reported_by": "IANS, republished by MENAFN",
+          "reported_by": "IANS (carried by Punjab Kesari English, MENAFN and others) and Ei Muhurte",
           "establishes": "That a man was arrested for posing as a police officer with a fake identity card, and that police say he admitted using AI to make it.",
-          "does_not_establish": "Which AI tool was used, the man's identity, the exact date, the sections applied, or that AI use is confirmed by anything other than the alleged admission."
+          "does_not_establish": "Which AI tool was used, the man's identity, the exact date, the sections applied, the court outcome, or that AI use is confirmed by anything other than the alleged admission."
         },
         "failure_modes": "not yet assessed",
         "crosswalk": "not yet assessed"
