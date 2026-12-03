@@ -4461,6 +4461,112 @@
         ],
         "crosswalk": "not yet assessed"
       }
+    },
+    {
+      "id": "IN-INC-23",
+      "title": "Man arrested in Bengal for threatening traffic police with an AI-generated police identity card",
+      "date": "2026-10-23",
+      "state": "West Bengal",
+      "systems": [
+        "AI tool used to make a fake police identity card (tool not named in the report)"
+      ],
+      "developer": "Unknown",
+      "deployer": "The man arrested (not named in the report), as alleged",
+      "harm": "A man allegedly posed as a police officer at the zero point of the Belgharia Expressway (Dum Dum area, North 24 Parganas), threatened and pressed on-duty Nimta Traffic Guard personnel to arrange a car to take him home, and was caught when a scan of his identity card showed it was fake. Police say he admitted during questioning that he made the card with artificial intelligence. No loss of money is reported.",
+      "harm_types": [
+        "Justice system integrity"
+      ],
+      "severity": 1,
+      "affected": "On-duty traffic police personnel",
+      "domains": [
+        "4.3"
+      ],
+      "entity": "Human",
+      "intent": "Intentional",
+      "timing": "Post-deployment",
+      "sectors": [
+        "Policing & security"
+      ],
+      "response": "Dum Dum police station arrested the man; a case was registered under 'relevant sections' of the Bharatiya Nyaya Sanhita (sections not named in the report). He was produced before a court in Barrackpore the next day, and police said they would seek his custody. Police are checking whether he used the card on other occasions or had help making it.",
+      "instruments": [
+        "G-BNS"
+      ],
+      "sources": [
+        {
+          "title": "IANS via MENAFN – Man Arrested In Bengal For Threatening Traffic Cops With AI-Generated Police Identity Card",
+          "url": "https://menafn.com/1111858994/Man-Arrested-In-Bengal-For-Threatening-Traffic-Cops-With-AI-Generated-Police-Identity-Card",
+          "date": "2026-10-24"
+        }
+      ],
+      "netra": {
+        "locations": {
+          "incident": "Belgharia Expressway, Dum Dum area, North 24 Parganas",
+          "victim": "West Bengal",
+          "accused": "West Bengal (as reported)",
+          "investigating_agency": "Dum Dum police station; Barrackpore Police Commissionerate",
+          "platform_service": "Not named",
+          "network": "Offline use of a printed card"
+        },
+        "authorities": [
+          "A-POLICE",
+          "A-COURT"
+        ],
+        "unknowns": [
+          "The man's name (not given in the report)",
+          "Which AI tool made the card",
+          "The exact date (the report says 'Friday night' and was published on Saturday 24 October 2026)",
+          "Which BNS sections were applied",
+          "Whether the card was used before, or anyone helped make it",
+          "Any court order or charge sheet"
+        ],
+        "overclaim": "The AI use rests on police saying the man allegedly admitted it in questioning, as relayed in one syndicated report. No police statement or court record in the sources confirms how the card was made. The report names no one as guilty; he is arrested, not convicted.",
+        "stages": {
+          "S01": "done",
+          "S02": "done",
+          "S03": "done",
+          "S04": "secondary",
+          "S05": "secondary",
+          "S06": "open",
+          "S07": "secondary",
+          "S08": "done",
+          "S09": "draft",
+          "S10": "draft",
+          "S11": "open",
+          "S12": "open",
+          "S13": "n/a",
+          "S14": "draft"
+        }
+      },
+      "review": "unreviewed",
+      "assessment": {
+        "review": "unreviewed",
+        "assessed_on": "2026-12-03",
+        "ai_role": {
+          "value": "suspected",
+          "basis": "The report says police said the man allegedly admitted, during questioning, that he made the card with AI. That is an alleged admission relayed by one news agency, not a police or court finding, so it is not marked confirmed."
+        },
+        "ai_system": {
+          "name": "Not named in the report",
+          "developer": "not established",
+          "deployer": "The man arrested, as alleged",
+          "version": "not yet assessed"
+        },
+        "impact": {
+          "who": "On-duty traffic police personnel",
+          "harm_types": [
+            "Justice system integrity"
+          ],
+          "scale": "not stated in sources"
+        },
+        "evidence_provenance": {
+          "produced_by": "Dum Dum police and the Barrackpore Police Commissionerate (as quoted)",
+          "reported_by": "IANS, republished by MENAFN",
+          "establishes": "That a man was arrested for posing as a police officer with a fake identity card, and that police say he admitted using AI to make it.",
+          "does_not_establish": "Which AI tool was used, the man's identity, the exact date, the sections applied, or that AI use is confirmed by anything other than the alleged admission."
+        },
+        "failure_modes": "not yet assessed",
+        "crosswalk": "not yet assessed"
+      }
     }
   ],
   "gaps": [
