@@ -1100,6 +1100,38 @@
       "note": "Checked 2026-12-03 against SEBI's PDF (17 pages; 629,499 bytes; last-modified 20 Jun 2025; SHA-256 e9e889549b11fff95d10a50dfff546f02c72063220c3cdf7a2ba7991d85c1585). Read: paras 1 to 7 (sections 5 to 7 and the comment dates); annexures A and B and the tiered-approach text in para 6 were only partly read. Final guidelines: none found in a web search on 2026-12-03; press reports of Oct and Nov 2026 quote SEBI's chairman saying they will be issued soon. One vendor page claims an Aug 2026 circular; no official source seen, so it is not recorded. SEBI's own circulars list was not searched."
     },
     {
+      "id": "G-SEBI-AIVULN",
+      "title": "SEBI advisory on emerging advanced AI tools for vulnerability detection (circular of 5 May 2026)",
+      "issuer": "SEBI (Information Technology Department)",
+      "type": "Advisory",
+      "force": "Soft law (binding effect not stated)",
+      "date": "2026-05-05",
+      "status": "Issued 5 May 2026, as an advisory; it cites s.11(1) of the SEBI Act, 1992 and mixes 'should', 'shall' and 'required'",
+      "sectors": [
+        "Securities markets",
+        "Finance & banking"
+      ],
+      "lifecycle": [
+        "Deploy",
+        "Operate & monitor"
+      ],
+      "actors": [
+        "Regulated entities",
+        "Exchanges",
+        "Market intermediaries"
+      ],
+      "domains": [
+        "2.2",
+        "4.2"
+      ],
+      "provisions": "Circular No. HO/13/19/12(1)2026-ITD-1_CIMGI/10873/2026. Task force cyber-suraksha.ai (para C); to be read with SEBI's Cybersecurity and Cyber Resilience Framework (para E); issued under s.11(1) SEBI Act, 1992 (para F). Annexure A: ten measures, including AI-assisted vulnerability assessment (item 2), risk assessment that may treat AI-based attack capability as a scenario (item 7), and a long-term plan for AI in detection and autonomous or agentic mitigation (item 10)",
+      "summary": "Warns regulated entities that AI-driven vulnerability-detection tools (it names Claude Mythos) raise new cyber risks, and sets up a task force of market infrastructure bodies to study them and share threat information. Annexure A lists ten steps for firms: patching, vulnerability assessments (using AI tools where possible), vendor checks, API security, SOC monitoring, risk assessment, and a plan for using AI in detection and response. It is about AI as a cyber-attack and defence tool, not about harm from AI systems to customers.",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/may-2026/1777992004516.pdf",
+      "verified": "yes",
+      "note": "Checked on 2026-12-03 against SEBI's PDF (7 pages, bilingual Hindi and English; 1,239,844 bytes; last-modified 5 May 2026; SHA-256 3f03d852670a0d14c0032383356f6a93692438c3b3f30b03e94047285c8ee0a6), found through SEBI's circulars listing. All seven pages were read in the English column. Signed by Mamata Roy, Deputy General Manager. The Hindi text was not compared line by line. The circular is called an advisory but cites s.11(1) of the SEBI Act and uses mandatory wording for MIIs (for example, Exchanges and Depositories 'shall direct' vendors); NETRA has not decided its binding effect. No penalty or deadline is stated. The task force's findings, any follow-up circular and whether firms have complied were not checked. Pointer for later finance-sector work: it names a specific AI model as an example of the tools it warns about.",
+      "checked": "2026-12-03"
+    },
+    {
       "id": "G-ICMR",
       "title": "Ethical Guidelines for Application of Artificial Intelligence in Biomedical Research and Healthcare",
       "issuer": "ICMR (DHR-ICMR AI Cell)",
