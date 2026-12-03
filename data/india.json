@@ -4,7 +4,7 @@
     "version": "0.3.1",
     "created": "2026-10-22",
     "checked": "2026-10-22",
-    "updated": "2026-11-09",
+    "updated": "2026-12-03",
     "maintainer": "Krunal Maheshwari, Advocate (Bar Council of Gujarat), AI governance researcher",
     "contact_email": "krunal.maheshwari@gmail.com",
     "status": "Pilot seed. All codings were drafted with AI assistance and are unreviewed unless marked otherwise.",
@@ -360,7 +360,7 @@
       "summary": "Core cyber law. Computer misuse, identity theft and personation offences, privacy violation, obscene content, blocking powers and intermediary safe harbour. No AI-specific provisions.",
       "url": "https://www.indiacode.nic.in/handle/123456789/13683",
       "verified": "yes",
-      "note": "Checked on 2026-11-01. The text of the Act was checked against a consolidated copy ('it_act_2000_updated.pdf', Act No. 21 of 2000) that the maintainer, Krunal Maheshwari, confirmed on 2026-11-01 was downloaded from meity.gov.in; the exact address was not recorded, so the url stays the India Code page for the Act. The copy contains every section listed (ss.43, 43A, 66, 66C, 66D, 66E, 67, 67A, 69A, 75, 79, 79A) and gives the commencement as '17th October, 2000, vide notification No. G.S.R. 788 (E)'. The s.43A end date is backed by G.S.R. 843(E) (Gazette, 13 November 2025, CG-DL-E-14112025-267647): DPDP Act s.44(2), which omits s.43A, comes into force eighteen months from publication. Section contents in the summary are a plain-language description, not quotes. Checked by the AI-assisted session on the maintainer's confirmation of the source. Confirmed by the maintainer, Krunal Maheshwari, on 2026-11-01.",
+      "note": "Checked on 2026-11-01. The text of the Act was checked against a consolidated copy ('it_act_2000_updated.pdf', Act No. 21 of 2000) that the maintainer, Krunal Maheshwari, confirmed on 2026-11-01 was downloaded from meity.gov.in; the exact address was not recorded, so the url stays the India Code page for the Act. The copy contains every section listed (ss.43, 43A, 66, 66C, 66D, 66E, 67, 67A, 69A, 75, 79, 79A) and gives the commencement as '17th October, 2000, vide notification No. G.S.R. 788 (E)'. The s.43A end date is backed by G.S.R. 843(E) (Gazette, 13 November 2025, CG-DL-E-14112025-267647): DPDP Act s.44(2), which omits s.43A, comes into force eighteen months from publication. Section contents in the summary are a plain-language description, not quotes. Checked by the AI-assisted session on the maintainer's confirmation of the source. Confirmed by the maintainer, Krunal Maheshwari, on 2026-11-01. On 2026-12-03 the Jan Vishwas (Amendment of Provisions) Act, 2023 (Act 18 of 2023, Gazette Extraordinary, Part II, Section 1, No. 21, 11 August 2023; 72 pages, SHA-256 561c61bb86e497396dfdf4c75545343850bb268f4334b1b99fecb6167ec83673), supplied by the maintainer, was read. It amends other sections of this Act (ss.44, 45, 46, 67C(2), 68(2), 69B(4), 70B(7), 72 and 72A, and omits s.66A) and none of the sections listed above. Its section 1(2) leaves commencement to notification, with different dates for different enactments; the commencement has not been checked, so whether the consolidated copy above already shows these changes is not known.",
       "checked": "2026-11-01"
     },
     {
@@ -390,9 +390,9 @@
       ],
       "provisions": "Rule 3(1)(a)-(b) due diligence (substituted by G.S.R. 794(E), 28 Oct 2022); rule 3(1)(d) removal on court order or government notice",
       "summary": "Due-diligence duties for intermediaries, including not hosting listed unlawful or knowingly false content. Invoked by MeitY against an AI chatbot answer in Feb 2024.",
-      "url": "https://www.thc.nic.in/Central%20Governmental%20Rules/IT(Intermediary%20Guidelines%20and%20Digital%20Media%20Ethics%20Code)%20Rules,%202021.pdf",
-      "verified": "partial",
-      "note": "Partly checked on 2026-11-01. (1) Principal rules checked against the Gazette pages of G.S.R. 139(E), New Delhi, 25 February 2021, Part II s.3(i), F. No. 16(4)/2020-CLES, signed by Dr. Rajendra Kumar, Addl. Secy., digitally signed by the Government of India Press on 25 February 2021 (copy from mib.gov.in, supplied by the maintainer). (2) Amendment history checked against the note to G.S.R. 120(E) (Gazette, 10 February 2026): G.S.R. 794(E) of 28 October 2022, G.S.R. 275(E) of 6 April 2023 and G.S.R. 775(E) of 22 October 2025. (3) A consolidated text 'updated as on 28.10.2022', supplied by the maintainer, marks rule 3(1)(a) and (b) as 'Substituted by notification G.S.R. 794(E), dated 28.10.2022'. Still missing for 'yes': an official link for the url (the current link is an unopened copy on thc.nic.in).",
+      "url": "https://www.meity.gov.in/static/uploads/2026/03/0b576f2071694b52e4cd6bb1b6dfab1e.pdf",
+      "verified": "yes",
+      "note": "Partly checked on 2026-11-01. (1) Principal rules checked against the Gazette pages of G.S.R. 139(E), New Delhi, 25 February 2021, Part II s.3(i), F. No. 16(4)/2020-CLES, signed by Dr. Rajendra Kumar, Addl. Secy., digitally signed by the Government of India Press on 25 February 2021 (copy from mib.gov.in, supplied by the maintainer). (2) Amendment history checked against the note to G.S.R. 120(E) (Gazette, 10 February 2026): G.S.R. 794(E) of 28 October 2022, G.S.R. 275(E) of 6 April 2023 and G.S.R. 775(E) of 22 October 2025. (3) A consolidated text 'updated as on 28.10.2022', supplied by the maintainer, marks rule 3(1)(a) and (b) as 'Substituted by notification G.S.R. 794(E), dated 28.10.2022'. (4) On 2026-12-03 the url was changed to a MeitY-hosted consolidated text, 'updated as on 10.02.2026' (33 pages, 437,556 bytes, SHA-256 a4c1a468dab5ffa29280a8d37a10a2a0d4d2644394ce5254db5b9eb714422c9d, server last-modified 2 March 2026), opened in a browser by the maintainer's session. Pages 1 to 3 and the last page were read: the page footnotes cite G.S.R. 139(E), 275(E), 794(E) and, for new clause 2(1)(ca) 'audio, visual or audio-visual information', G.S.R. 120(E) dated 10.02.2026. (5) On 2026-12-03 rule 3 was read in full in that text (pages 5 to 13: 3(1)(a) to (n), 3(2) and 3(3), with every footnote). Findings: 3(1)(a) and (b) carry 'Subs. by G.S.R. 794(E), dated 28.10.2022'; 3(1)(b)(v) in this copy still carries the wording on information 'identified as fake or false or misleading by such fact check unit of the Central Government' (inserted by G.S.R. 275(E), 6.4.2023), and its present legal effect has not been checked; 3(1)(c) 'every three months' and new 3(1)(ca) and (cb) come from G.S.R. 120(E) of 10.02.2026, and the footnotes cite a Corrigendum, G.S.R. 148(E) of 26.02.2026, correcting the Sanhita references; 3(1)(d) was substituted by G.S.R. 775(E) of 22.10.2025 (w.e.f. 15.11.2025) and now reads 'three hours', with an officer of at least Joint Secretary rank (Deputy Inspector General of Police for police intimations) and monthly review; 3(1)(j) says 'seventy two hours'; 3(2)(a)(i) says acknowledge within 24 hours and resolve within 'seven days' (36 hours for the listed removal complaints) and 3(2)(b) says 'two hours'; 3(3) covers synthetically generated information (labelling, permanent metadata or unique identifier where technically feasible, no removal of the label). The text of rule 3 matches the provisions field, the dates and the summary's description of the duties. Not covered: the sentence in the summary about MeitY and a chatbot answer in February 2024 comes from other sources, not this text; rules other than rule 3 (including rules 4, 4A, 7 and Part III) were not read in full; a consolidated copy is not the Gazette notification, and G.S.R. 148(E) itself has not been seen. Marked 'yes' for the text of rule 3 as in force on 10.02.2026, as the maintainer chose to read rule 3 in full first.",
       "notifications": [
         {
           "no": "G.S.R. 139(E)",
@@ -413,6 +413,17 @@
           "no": "G.S.R. 775(E)",
           "date": "2025-10-22",
           "what": "Amendment"
+        },
+        {
+          "no": "G.S.R. 120(E)",
+          "date": "2026-02-10",
+          "effective": "2026-02-20",
+          "what": "Amendment Rules, 2026"
+        },
+        {
+          "no": "G.S.R. 148(E)",
+          "date": "2026-02-26",
+          "what": "Corrigendum to the 2026 Amendment Rules (cited in the footnotes of the consolidated text; not seen)"
         }
       ]
     },
@@ -735,11 +746,11 @@
         "4.3",
         "7.3"
       ],
-      "provisions": "ss.2(18), 2(28), 2(34), 2(47), 10, 21",
+      "provisions": "ss.2(7), 2(18), 2(22), 2(28), 2(33), 2(34), 2(42), 2(47), 10, 21, 38(4), 84-85",
       "summary": "Possible route for consumers harmed by defective AI products or misleading AI claims, including deepfake endorsements.",
       "url": "https://www.indiacode.nic.in/",
       "verified": "partial",
-      "note": "Act text checked on 2026-11-01 against the Gazette of India Extraordinary, Part II, Section 1, No. 54, 9 August 2019, supplied by the maintainer: 'The Consumer Protection Act, 2019 (No. 35 of 2019)', assent 9 August 2019; s.1(3) leaves commencement to notification; s.2(18) 'endorsement', s.2(28) 'misleading advertisement', s.2(34) 'product liability', s.2(47) 'unfair trade practice', s.10 Central Consumer Protection Authority, s.21 directions and penalties against false or misleading advertisements. Still missing for 'yes': S.O. 2351(E), the notification behind the 20 July 2020 commencement date, and a specific link for the url (it is still India Code's home page).",
+      "note": "Act text checked on 2026-11-01 against the Gazette of India Extraordinary, Part II, Section 1, No. 54, 9 August 2019, supplied by the maintainer: 'The Consumer Protection Act, 2019 (No. 35 of 2019)', assent 9 August 2019; s.1(3) leaves commencement to notification; s.2(18) 'endorsement', s.2(28) 'misleading advertisement', s.2(34) 'product liability', s.2(47) 'unfair trade practice', s.10 Central Consumer Protection Authority, s.21 directions and penalties against false or misleading advertisements. Re-read in full on 2026-12-03 from the same Gazette text (40 pages, SHA-256 0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756, supplied by the maintainer). Points in the text that limit its use for AI harm: s.2(42) 'service' does not include a service rendered free of charge; s.2(22) 'harm' excludes commercial or economic loss; s.2(7) 'consumer' excludes a person who buys or hires for a commercial purpose; whether AI software is a 'product' under s.2(33) is not answered in the text and stays an interpretive question. Also in the text: s.2(18) endorsement includes depiction of a person's 'likeness or other identifiable personal characteristics'; s.21(5) gives an endorser who exercised due diligence a defence; s.38(4) lets a Commission order an electronic service provider to produce information; ss.84-85 liability of product manufacturers and product service providers. Still missing for 'yes': the notification behind the 20 July 2020 commencement date, and a specific link for the url (it is still India Code's home page). Caution on the number 'S.O. 2351(E)': it comes from secondary sources and has not been checked against a 2020 Gazette copy. A file supplied on 2026-12-03 with that number is a different notification (Ministry of Labour and Employment, Code on Social Security, 8 May 2026) and is not a source for this record.",
       "act_no": "Act 35 of 2019",
       "notifications": [
         {
@@ -804,11 +815,11 @@
       "domains": [
         "6.3"
       ],
-      "provisions": "s.14 reproduction right; s.52(1)(a) fair dealing (as applied in ANI v OpenAI, 2026)",
+      "provisions": "s.14(a)(i) reproduction right, including storing in any medium by electronic means; s.52(1)(a) fair dealing and its Explanation on electronic storage (as applied in ANI v OpenAI, 2026)",
       "summary": "Governs use of copyrighted works to train AI. Delhi High Court applied fair dealing to training storage at the interim stage in July 2026.",
-      "url": "https://www.indiacode.nic.in/",
-      "verified": "partial",
-      "note": "Commencement date from researcher knowledge; s.52(1)(a) reading from iPleaders summary of ANI v OpenAI."
+      "url": "https://copyright.gov.in/documents/copyright_act_1957.pdf",
+      "verified": "yes",
+      "note": "Checked on 2026-12-03 against the Copyright Office (DPIIT) text of the Act, 52 pages, opened in a browser (857,228 bytes, SHA-256 1defce918d9a51a7d8f49417c93787cf25a1184e98fa0497d3559825db0e908d, server last-modified 22 February 2018). Read: s.1 (Act No. 14 of 1957, 4 June 1957; comes into force on a date the Central Government appoints); s.14(a)(i) 'to reproduce the work in any material form including the storing of it in any medium by electronic means'; s.14(c)(i)(A) the same for artistic works; s.52(1)(a) 'a fair dealing with any work, not being a computer programme' for (i) private or personal use, including research, (ii) criticism or review, (iii) reporting of current events and current affairs, with the Explanation that storing a work in any electronic medium for those purposes, including incidental storage of a computer programme that is not an infringing copy, is not infringement. The commencement date 21 January 1958 is not in that copy; it rests on India Code's page for the Act (Enforcement Date 21-01-1958, notification No. 269 of 21 January 1958, Gazette of India Extraordinary, Part II, sec. 3) and a footnote in the Copyright Office's Rules PDF (S.R.O. No. 269), both seen only as search results, not opened. Not covered: India Code's PDF 'As on the 15th June, 2026' could not be opened (the page did not load, and the fetch tool was refused by its robots.txt), so amendments after 2018 to these sections are unchecked; the Act has other provisions not read; the summary's line on the Delhi High Court rests on the G-J-ANI record, which was checked against the judgment. Research material, not legal advice."
     },
     {
       "id": "G-DPIIT-WP",
@@ -1239,11 +1250,11 @@
     {
       "id": "G-J-ARIJIT",
       "title": "Arijit Singh v. Codible Ventures LLP (Bombay High Court)",
-      "issuer": "Bombay High Court (Justice Riyaz Chagla)",
+      "issuer": "Bombay High Court (R.I. Chagla J.)",
       "type": "Judicial order (ad-interim)",
       "force": "Judicial",
       "date": "2024-07-26",
-      "status": "Ad-interim injunction",
+      "status": "Ex parte ad-interim order of 26.07.2024, continued to 3.9.2024; later orders not checked",
       "sectors": [
         "Media, entertainment & creators",
         "AI development"
@@ -1261,10 +1272,10 @@
         "4.3"
       ],
       "provisions": "Personality rights; right of publicity",
-      "summary": "Barred AI platforms from cloning or synthesising the singer’s voice, likeness or persona without consent.",
-      "url": "https://spicyip.com/2024/08/synthetic-singers-and-voice-theft-bomhc-protects-arijit-singhs-personality-rights-part-i.html",
-      "verified": "partial",
-      "note": "Order PDF available via Columbia Global Freedom of Expression; not read."
+      "summary": "Ex parte ad-interim order restraining the named defendants (Nos. 1 to 25, 37 and 38) from using the singer’s name, voice, image or persona for commercial or personal gain without consent, including by creating or using AI voice models, voice conversion tools, synthesized voices, deepfakes and face morphing. It also locks two domain names, requires takedown or editing of listed videos and orders disclosure of details. Ad-interim only.",
+      "url": "https://globalfreedomofexpression.columbia.edu/wp-content/uploads/2025/03/arijit-singh-vs-codible-ventures-llp-552701.pdf",
+      "verified": "yes",
+      "note": "Checked on 2026-12-03 against the order itself: Interim Application (L) No. 23560 of 2024 in COM IPR Suit (L) No. 23443 of 2024, High Court of Judicature at Bombay, Commercial Division, R.I. Chagla J., 26 July 2024, 32 pages (court copy stamped uploaded and downloaded 31/07/2024, hosted by Columbia Global Freedom of Expression; 178,134 bytes, SHA-256 c3e26069b2c34681251be428199b42a5418ab13a328cdad16b138b0ad8db7ba7, server last-modified 6 April 2026). Paragraphs 22 to 33 were read in a browser: para 22 prima facie view that a strong case is made out for an ad-interim injunction; para 24 ex parte ad-interim order on prayer clauses (a), (d), (e), (f) and (g), with the quoted prayer (a) restraining Defendant Nos. 1 to 25, 37 and 38 from misusing name, voice, singing mannerism, image, signature and persona, including by AI voice models, voice conversion tools, synthesized voices, deepfakes and face morphing; para 25 not operative against Defendant No. 10 at this stage; para 26 domain names arijitsingh.com and arijitsingh.in to be locked or suspended; para 27 Defendant Nos. 1, 2 and 7 to edit or remove references in five listed videos; paras 28 and 29 disclosure and service; para 30 liberty to apply; para 31 listed on 2 September 2024; para 32 order to continue till 3 September 2024. Not covered: paragraphs 1 to 21 (the plaint and reasoning) were not read; what happened at and after the hearing of 2 September 2024 is not checked; no neutral citation appears in the order (a report cites 2024 SCC OnLine Bom 2445, which has not been seen). The order does not itself say which defendants are AI platforms. Research material, not legal advice."
     },
     {
       "id": "G-J-ANI",
@@ -1290,10 +1301,10 @@
         "6.3"
       ],
       "provisions": "Copyright Act ss.14, 52(1)(a); jurisdiction over foreign servers",
-      "summary": "Prima facie: Delhi courts have jurisdiction; storing works for training falls within fair dealing; no substantial reproduction shown in outputs. Findings are interim only.",
-      "url": "https://blog.ipleaders.in/ani-v-openai-ai-training-copyright-ruling/",
-      "verified": "partial",
-      "note": "Partly checked on 2026-11-01 against two official orders on the Delhi High Court portal. Order of 24.07.2026 (downloadOrderbByDate/CS(COMM)/1028/2024/24-07-2026): Justice Amit Bansal; I.A. 45300/2024 'decided' through a separate judgment pronounced that day; suit listed on 11 September 2026. Order of 27.07.2026: corrects a citation in paragraph 80 of that judgment. Still missing for 'yes': the judgment itself (holding on jurisdiction, fair dealing and outputs) and the neutral citation 2026:DHC:5900, which rest on the iPleaders summary at the url."
+      "summary": "Prima facie: Delhi courts have jurisdiction; storing works for training falls under Section 52(1)(a) of the Copyright Act; no substantial reproduction shown in outputs. Findings are interim only.",
+      "url": "https://delhihighcourt.nic.in/app/showFileJudgment/ABL24072026SC10282024_171649.pdf",
+      "verified": "yes",
+      "note": "Checked against the judgment itself (Justice Amit Bansal, pronounced 24.07.2026, reserved 27.03.2026; 135 pages, on the Delhi High Court site at the url) together with the order of 27.07.2026 that corrects paragraph 80 (the copy read carries the corrected paragraph 80). The file read was a 137-page PDF (2-page order of 27.07.2026 plus the 135-page judgment; SHA-256 starts 155c6546 and ends 9cac). The three holdings in the summary match the judgment (paragraph references 48/55, 124-125, 256/271 and 270/272-274), and all are interim, prima facie findings on I.A. 45300/2024; the suit was listed on 11 September 2026. The earlier note cited a neutral citation 2026:DHC:5900 from a secondary summary; it does not appear in the judgment text read and is not relied on. Research material, not legal advice."
     },
     {
       "id": "G-CERTIN-AIAUD",
