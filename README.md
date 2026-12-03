@@ -36,7 +36,7 @@ Each case is traced through NETRA, a 14-stage method, and says what is still unk
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | **Indian AI incidents** | **Laws, rules, advisories, court orders** | **Risks quoted from government frameworks** | **Measures** | **Bodies in the "Whom to approach" directory** | **AI model cards** |
 
-Data updated 2026-11-09. Every record says whether a person has reviewed it.
+Data updated 2026-12-03. Every record says whether a person has reviewed it.
 
 ## Why it exists
 
