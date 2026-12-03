@@ -222,7 +222,11 @@
       "url": null,
       "verified": "no",
       "source": "No official link confirmed yet.",
-      "priority": true
+      "priority": true,
+      "law_sections": {
+        "G-ITR21": "rule 3(2): grievance redressal",
+        "G-ITR26": "rule 3(2)(a)-(b): complaint time limits as amended in 2026"
+      }
     },
     {
       "id": "U-GAC",

@@ -206,6 +206,9 @@ footer .inner{padding-block:18px;display:flex;flex-direction:column;gap:4px}
 .chip{display:inline-flex;align-items:center;gap:6px;font-size:.76rem;font-weight:500;padding:2px 9px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);max-width:100%;text-align:left}
 .chip i{width:9px;height:9px;border-radius:50%;flex:none;background:var(--c,var(--accent))}
 button.chip{cursor:pointer;font-family:inherit}
+a.chip{cursor:pointer;text-decoration:none}
+a.chip:hover,a.chip:focus-visible{border-color:var(--accent);text-decoration:underline}
+.chip .sec{font-weight:400;opacity:.85}
 button.chip:hover{border-color:var(--c,var(--accent))}
 .chip.dom{background:color-mix(in srgb,var(--c) 12%,var(--sheet));border-color:color-mix(in srgb,var(--c) 45%,var(--line))}
 .chip.hard{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
@@ -466,7 +469,12 @@ const contactBox = () => `<section class="sheet" id="contact">${H3('Maintainer a
    <p class="note" style="margin-top:10px">This is a research project, not a helpline, and it cannot give legal advice. For financial cyber fraud, call 1930 or use cybercrime.gov.in.</p></section>`;
 const correctLink = rec => `<a href="${esc(correctUrl(rec))}" target="_blank" rel="noopener" class="note">Suggest a correction</a>`;
 const shortIns = i => i.title.replace(/\s*\(.*?\)\s*/g,' ').replace(/,? (\d{4})$/,' $1').trim().slice(0,58);
-const insChip = id => { const i = INS[id]; return i ? `<span class="chip ${isHard(i)?'hard':'soft'}" data-tip="<b>${esc(i.title)}</b>${esc(i.force)} · ${esc(i.status)}">${esc(shortIns(i))}</span>` : esc(id); };
+const insChip = (id, sec) => { const i = INS[id]; if (!i) return esc(id);
+  const cls = `chip ${isHard(i)?'hard':'soft'}`, name = esc(shortIns(i)) + (sec ? ` <span class="sec">(${esc(sec)})</span>` : '');
+  const prov = i.provisions ? `<br>Provisions NETRA records: ${esc(String(i.provisions).slice(0,200))}${String(i.provisions).length>200?'…':''}` : '';
+  const warn = i.verified === 'yes' ? '' : '<br>Link not fully checked yet.';
+  const tip = `<b>${esc(i.title)}</b>${esc(i.force)} · ${esc(i.status)}${prov}${warn}<br>Click to open the source in a new window.`;
+  return /^https:\/\//.test(i.url || '') ? `<a class="${cls}" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer" data-tip="${tip}">${name}</a>` : `<span class="${cls}" data-tip="${tip.replace('<br>Click to open the source in a new window.','')}">${name}</span>`; };
 const SEVC = {1:'var(--na)',2:'var(--d4)',3:'var(--d2)',4:'var(--open)',5:'var(--open)'};
 const sevm = n => `<span class="sevm" style="--sc:${SEVC[n]}" data-tip="Severity ${n} of 5: ${esc(T.severity[n])} (pilot coding)">${[1,2,3,4,5].map(k=>`<span class="${k<=n?'f':''}"></span>`).join('')}<em>${esc(T.severity[n])}</em></span>`;
 const head = (eyebrow, t, d) => `<div class="head"><h2>${esc(t)}</h2><p class="hint">${d}</p></div>`;
@@ -585,7 +593,7 @@ function dirBody(b){
    <div class="row"><span class="chip" style="--c:${ROLE_COL[b.role]}"><i></i>${esc(ROLE_NAME[b.role])}</span><span class="chip">${esc(b.group)}</span><span class="note">${esc(b.level==='union'?'Union':`${b.place} (${b.place_type})`)}</span>${vlabel(b)}</div>
    <h3 style="margin-top:10px;font-size:1.4rem">${esc(b.name)}</h3><p class="hint">What this body can do, the laws it may apply, and how to reach it.</p>
    <dl class="kv"><dt>What it can do</dt><dd>${esc(b.can_do)}</dd>
-    <dt>Laws it may apply</dt><dd>${b.laws.length?`<div class="row">${b.laws.map(insChip).join('')}</div>`:'<span class="note">None recorded yet.</span>'}</dd>
+    <dt>Laws it may apply</dt><dd>${b.laws.length?`<div class="row">${b.laws.map(l=>insChip(l, (b.law_sections||{})[l])).join('')}</div>`:'<span class="note">None recorded yet.</span>'}</dd>
     <dt>How to report</dt><dd>${esc(b.how_to_report)}${b.phone?` <b>Phone: ${esc(b.phone)}</b>`:''}</dd>
     <dt>Official website</dt><dd>${b.url?`<a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(new URL(b.url).hostname)}</a>`:'<span class="note">Not added yet.</span>'}</dd>
     <dt>Date checked</dt><dd>${b.checked_on?`${esc(b.checked_on)} by ${esc(b.checked_by)}`:'<span class="note">Not yet checked against an official source.</span>'}</dd>
