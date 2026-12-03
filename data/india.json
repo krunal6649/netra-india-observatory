@@ -391,8 +391,8 @@
       "provisions": "Rule 3(1)(a)-(b) due diligence (substituted by G.S.R. 794(E), 28 Oct 2022); rule 3(1)(d) removal on court order or government notice",
       "summary": "Due-diligence duties for intermediaries, including not hosting listed unlawful or knowingly false content. Invoked by MeitY against an AI chatbot answer in Feb 2024.",
       "url": "https://www.meity.gov.in/static/uploads/2026/03/0b576f2071694b52e4cd6bb1b6dfab1e.pdf",
-      "verified": "partial",
-      "note": "Partly checked on 2026-11-01. (1) Principal rules checked against the Gazette pages of G.S.R. 139(E), New Delhi, 25 February 2021, Part II s.3(i), F. No. 16(4)/2020-CLES, signed by Dr. Rajendra Kumar, Addl. Secy., digitally signed by the Government of India Press on 25 February 2021 (copy from mib.gov.in, supplied by the maintainer). (2) Amendment history checked against the note to G.S.R. 120(E) (Gazette, 10 February 2026): G.S.R. 794(E) of 28 October 2022, G.S.R. 275(E) of 6 April 2023 and G.S.R. 775(E) of 22 October 2025. (3) A consolidated text 'updated as on 28.10.2022', supplied by the maintainer, marks rule 3(1)(a) and (b) as 'Substituted by notification G.S.R. 794(E), dated 28.10.2022'. (4) On 2026-12-03 the url was changed to a MeitY-hosted consolidated text, 'updated as on 10.02.2026' (33 pages, 437,556 bytes, SHA-256 a4c1a468dab5ffa29280a8d37a10a2a0d4d2644394ce5254db5b9eb714422c9d, server last-modified 2 March 2026), opened in a browser by the maintainer's session. Pages 1 to 3 and the last page were read: the page footnotes cite G.S.R. 139(E), 275(E), 794(E) and, for new clause 2(1)(ca) 'audio, visual or audio-visual information', G.S.R. 120(E) dated 10.02.2026. The rules on intermediary duties (including rule 3) and any synthetic-content provisions in that text were not read in full. A consolidated copy is not the Gazette notification. The official-link gap is closed; whether to mark 'yes' is the maintainer's decision.",
+      "verified": "yes",
+      "note": "Partly checked on 2026-11-01. (1) Principal rules checked against the Gazette pages of G.S.R. 139(E), New Delhi, 25 February 2021, Part II s.3(i), F. No. 16(4)/2020-CLES, signed by Dr. Rajendra Kumar, Addl. Secy., digitally signed by the Government of India Press on 25 February 2021 (copy from mib.gov.in, supplied by the maintainer). (2) Amendment history checked against the note to G.S.R. 120(E) (Gazette, 10 February 2026): G.S.R. 794(E) of 28 October 2022, G.S.R. 275(E) of 6 April 2023 and G.S.R. 775(E) of 22 October 2025. (3) A consolidated text 'updated as on 28.10.2022', supplied by the maintainer, marks rule 3(1)(a) and (b) as 'Substituted by notification G.S.R. 794(E), dated 28.10.2022'. (4) On 2026-12-03 the url was changed to a MeitY-hosted consolidated text, 'updated as on 10.02.2026' (33 pages, 437,556 bytes, SHA-256 a4c1a468dab5ffa29280a8d37a10a2a0d4d2644394ce5254db5b9eb714422c9d, server last-modified 2 March 2026), opened in a browser by the maintainer's session. Pages 1 to 3 and the last page were read: the page footnotes cite G.S.R. 139(E), 275(E), 794(E) and, for new clause 2(1)(ca) 'audio, visual or audio-visual information', G.S.R. 120(E) dated 10.02.2026. (5) On 2026-12-03 rule 3 was read in full in that text (pages 5 to 13: 3(1)(a) to (n), 3(2) and 3(3), with every footnote). Findings: 3(1)(a) and (b) carry 'Subs. by G.S.R. 794(E), dated 28.10.2022'; 3(1)(b)(v) in this copy still carries the wording on information 'identified as fake or false or misleading by such fact check unit of the Central Government' (inserted by G.S.R. 275(E), 6.4.2023), and its present legal effect has not been checked; 3(1)(c) 'every three months' and new 3(1)(ca) and (cb) come from G.S.R. 120(E) of 10.02.2026, and the footnotes cite a Corrigendum, G.S.R. 148(E) of 26.02.2026, correcting the Sanhita references; 3(1)(d) was substituted by G.S.R. 775(E) of 22.10.2025 (w.e.f. 15.11.2025) and now reads 'three hours', with an officer of at least Joint Secretary rank (Deputy Inspector General of Police for police intimations) and monthly review; 3(1)(j) says 'seventy two hours'; 3(2)(a)(i) says acknowledge within 24 hours and resolve within 'seven days' (36 hours for the listed removal complaints) and 3(2)(b) says 'two hours'; 3(3) covers synthetically generated information (labelling, permanent metadata or unique identifier where technically feasible, no removal of the label). The text of rule 3 matches the provisions field, the dates and the summary's description of the duties. Not covered: the sentence in the summary about MeitY and a chatbot answer in February 2024 comes from other sources, not this text; rules other than rule 3 (including rules 4, 4A, 7 and Part III) were not read in full; a consolidated copy is not the Gazette notification, and G.S.R. 148(E) itself has not been seen. Marked 'yes' for the text of rule 3 as in force on 10.02.2026, as the maintainer chose to read rule 3 in full first.",
       "notifications": [
         {
           "no": "G.S.R. 139(E)",
@@ -413,6 +413,17 @@
           "no": "G.S.R. 775(E)",
           "date": "2025-10-22",
           "what": "Amendment"
+        },
+        {
+          "no": "G.S.R. 120(E)",
+          "date": "2026-02-10",
+          "effective": "2026-02-20",
+          "what": "Amendment Rules, 2026"
+        },
+        {
+          "no": "G.S.R. 148(E)",
+          "date": "2026-02-26",
+          "what": "Corrigendum to the 2026 Amendment Rules (cited in the footnotes of the consolidated text; not seen)"
         }
       ]
     },
