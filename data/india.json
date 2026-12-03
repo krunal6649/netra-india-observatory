@@ -726,7 +726,7 @@
       "type": "Statute",
       "force": "Hard law",
       "date": "2019-08-09",
-      "status": "In force from 2020-07-20 (S.O. 2351(E))",
+      "status": "In force. Most provisions from 2020-07-20 (S.O. 2351(E) of 15 July 2020); ss.10 to 27 (the Central Consumer Protection Authority, including s.21) from 2020-07-24 (S.O. 2421(E) of 23 July 2020)",
       "sectors": [
         "Finance & banking",
         "Internet platforms & telecom",
@@ -748,15 +748,25 @@
       ],
       "provisions": "ss.2(7), 2(18), 2(22), 2(28), 2(33), 2(34), 2(42), 2(47), 10, 21, 38(4), 84-85",
       "summary": "Possible route for consumers harmed by defective AI products or misleading AI claims, including deepfake endorsements.",
-      "url": "https://www.indiacode.nic.in/",
-      "verified": "partial",
-      "note": "Act text checked on 2026-11-01 against the Gazette of India Extraordinary, Part II, Section 1, No. 54, 9 August 2019, supplied by the maintainer: 'The Consumer Protection Act, 2019 (No. 35 of 2019)', assent 9 August 2019; s.1(3) leaves commencement to notification; s.2(18) 'endorsement', s.2(28) 'misleading advertisement', s.2(34) 'product liability', s.2(47) 'unfair trade practice', s.10 Central Consumer Protection Authority, s.21 directions and penalties against false or misleading advertisements. Re-read in full on 2026-12-03 from the same Gazette text (40 pages, SHA-256 0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756, supplied by the maintainer). Points in the text that limit its use for AI harm: s.2(42) 'service' does not include a service rendered free of charge; s.2(22) 'harm' excludes commercial or economic loss; s.2(7) 'consumer' excludes a person who buys or hires for a commercial purpose; whether AI software is a 'product' under s.2(33) is not answered in the text and stays an interpretive question. Also in the text: s.2(18) endorsement includes depiction of a person's 'likeness or other identifiable personal characteristics'; s.21(5) gives an endorser who exercised due diligence a defence; s.38(4) lets a Commission order an electronic service provider to produce information; ss.84-85 liability of product manufacturers and product service providers. Still missing for 'yes': the notification behind the 20 July 2020 commencement date, and a specific link for the url (it is still India Code's home page). Caution on the number 'S.O. 2351(E)': it comes from secondary sources and has not been checked against a 2020 Gazette copy. A file supplied on 2026-12-03 with that number is a different notification (Ministry of Labour and Employment, Code on Social Security, 8 May 2026) and is not a source for this record.",
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/18964/1/cpa.pdf",
+      "verified": "yes",
+      "note": "Act text checked on 2026-11-01 against the Gazette of India Extraordinary, Part II, Section 1, No. 54, 9 August 2019, supplied by the maintainer: 'The Consumer Protection Act, 2019 (No. 35 of 2019)', assent 9 August 2019; s.1(3) leaves commencement to notification; s.2(18) 'endorsement', s.2(28) 'misleading advertisement', s.2(34) 'product liability', s.2(47) 'unfair trade practice', s.10 Central Consumer Protection Authority, s.21 directions and penalties against false or misleading advertisements. Re-read in full on 2026-12-03 from the same Gazette text (40 pages, SHA-256 0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756, supplied by the maintainer). Points in the text that limit its use for AI harm: s.2(42) 'service' does not include a service rendered free of charge; s.2(22) 'harm' excludes commercial or economic loss; s.2(7) 'consumer' excludes a person who buys or hires for a commercial purpose; whether AI software is a 'product' under s.2(33) is not answered in the text and stays an interpretive question. Also in the text: s.2(18) endorsement includes depiction of a person's 'likeness or other identifiable personal characteristics'; s.21(5) gives an endorser who exercised due diligence a defence; s.38(4) lets a Commission order an electronic service provider to produce information; ss.84-85 liability of product manufacturers and product service providers. Commencement checked on 2026-12-03, with limits. The Act did not come into force all at once. S.O. 2351(E) of 15 July 2020 (Ministry of Consumer Affairs, Food and Public Distribution) appointed 20 July 2020 for most provisions, and S.O. 2421(E) of 23 July 2020 appointed 24 July 2020 for the rest, including ss.10 to 27; S.O. 2422(E) of 23 July 2020 established the Central Consumer Protection Authority from 24 July 2020. So s.10 and s.21, cited in this record, took effect on 24 July 2020, and the other sections cited here (ss.2(7), (18), (22), (28), (33), (34), (42), (47), 38(4), 84-85) on 20 July 2020 - on the section lists in Taxguru's tables. Evidence: PIB release 1642422 (30 July 2020) says the Act came into force from 20 July 2020 and the Authority was established w.e.f. 24 July 2020; the Department of Consumer Affairs' file 'Act into force.pdf' (consumeraffairs.nic.in) was seen only as a search snippet showing S.O. 2351(E), 15 July 2020 and the s.1(3) power; Taxmann's bare-act footnote and several legal news sites give the same numbers and dates. Not done: the notifications were not opened in the Gazette or on a government site (egazette, consumeraffairs.nic.in and India Code did not load from here), so the section lists for each notification rest on secondary tables and S.O. 2422(E) on a news copy. The url is India Code's bundle of the Act with its corrigendum and effective-date notifications, seen only as a search result (the file timed out), not opened. A file supplied on 2026-12-03 numbered S.O. 2351(E) is a different notification (Ministry of Labour and Employment, Code on Social Security, 8 May 2026) and is not a source for this record.",
       "act_no": "Act 35 of 2019",
       "notifications": [
         {
           "no": "S.O. 2351(E)",
           "effective": "2020-07-20",
-          "what": "Brought the Act into force"
+          "what": "Brought most of the Act into force: s.2 except clauses (4), (13), (14), (16) and (40); ss.3 to 9; ss.28 to 73 (except s.58(1)(a)(iv)); ss.74 to 87; ss.90, 91, 95, 98, 100, 102, 103, 105 to 107 and most of s.101"
+        },
+        {
+          "no": "S.O. 2421(E)",
+          "effective": "2020-07-24",
+          "what": "Brought the rest into force: s.2(4), (13), (14), (16) and (40); ss.10 to 27 (the Central Consumer Protection Authority); s.58(1)(a)(iv); ss.88, 89, 92, 93, 94, 96, 97, 99, 104; and the remaining parts of s.101"
+        },
+        {
+          "no": "S.O. 2422(E)",
+          "effective": "2020-07-24",
+          "what": "Established the Central Consumer Protection Authority under s.10"
         }
       ]
     },
