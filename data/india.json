@@ -1250,11 +1250,11 @@
     {
       "id": "G-J-ARIJIT",
       "title": "Arijit Singh v. Codible Ventures LLP (Bombay High Court)",
-      "issuer": "Bombay High Court (Justice Riyaz Chagla)",
+      "issuer": "Bombay High Court (R.I. Chagla J.)",
       "type": "Judicial order (ad-interim)",
       "force": "Judicial",
       "date": "2024-07-26",
-      "status": "Ad-interim injunction",
+      "status": "Ex parte ad-interim order of 26.07.2024, continued to 3.9.2024; later orders not checked",
       "sectors": [
         "Media, entertainment & creators",
         "AI development"
@@ -1272,10 +1272,10 @@
         "4.3"
       ],
       "provisions": "Personality rights; right of publicity",
-      "summary": "Barred AI platforms from cloning or synthesising the singer’s voice, likeness or persona without consent.",
-      "url": "https://spicyip.com/2024/08/synthetic-singers-and-voice-theft-bomhc-protects-arijit-singhs-personality-rights-part-i.html",
-      "verified": "partial",
-      "note": "Order PDF available via Columbia Global Freedom of Expression; not read."
+      "summary": "Ex parte ad-interim order restraining the named defendants (Nos. 1 to 25, 37 and 38) from using the singer’s name, voice, image or persona for commercial or personal gain without consent, including by creating or using AI voice models, voice conversion tools, synthesized voices, deepfakes and face morphing. It also locks two domain names, requires takedown or editing of listed videos and orders disclosure of details. Ad-interim only.",
+      "url": "https://globalfreedomofexpression.columbia.edu/wp-content/uploads/2025/03/arijit-singh-vs-codible-ventures-llp-552701.pdf",
+      "verified": "yes",
+      "note": "Checked on 2026-12-03 against the order itself: Interim Application (L) No. 23560 of 2024 in COM IPR Suit (L) No. 23443 of 2024, High Court of Judicature at Bombay, Commercial Division, R.I. Chagla J., 26 July 2024, 32 pages (court copy stamped uploaded and downloaded 31/07/2024, hosted by Columbia Global Freedom of Expression; 178,134 bytes, SHA-256 c3e26069b2c34681251be428199b42a5418ab13a328cdad16b138b0ad8db7ba7, server last-modified 6 April 2026). Paragraphs 22 to 33 were read in a browser: para 22 prima facie view that a strong case is made out for an ad-interim injunction; para 24 ex parte ad-interim order on prayer clauses (a), (d), (e), (f) and (g), with the quoted prayer (a) restraining Defendant Nos. 1 to 25, 37 and 38 from misusing name, voice, singing mannerism, image, signature and persona, including by AI voice models, voice conversion tools, synthesized voices, deepfakes and face morphing; para 25 not operative against Defendant No. 10 at this stage; para 26 domain names arijitsingh.com and arijitsingh.in to be locked or suspended; para 27 Defendant Nos. 1, 2 and 7 to edit or remove references in five listed videos; paras 28 and 29 disclosure and service; para 30 liberty to apply; para 31 listed on 2 September 2024; para 32 order to continue till 3 September 2024. Not covered: paragraphs 1 to 21 (the plaint and reasoning) were not read; what happened at and after the hearing of 2 September 2024 is not checked; no neutral citation appears in the order (a report cites 2024 SCC OnLine Bom 2445, which has not been seen). The order does not itself say which defendants are AI platforms. Research material, not legal advice."
     },
     {
       "id": "G-J-ANI",
