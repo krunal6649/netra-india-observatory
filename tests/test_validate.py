@@ -175,6 +175,10 @@ class Tests(unittest.TestCase):
         # The three METR reports from global evidence are all used
         self.assertEqual({t["report"] for x in m for t in x["tests"] if t.get("report")}, {"TR-001", "TR-002", "TR-003"})
 
+    def test_directory_law_sections_must_match_laws(self):
+        d = copy.deepcopy(self.dir); d["bodies"][0]["law_sections"] = {"G-NOT-LISTED": "rule 1"}
+        self.rejects(self.india, "law_sections", d)
+
     def test_model_overclaim_required(self):
         d = copy.deepcopy(self.models); d["models"][0]["netra"]["overclaim"] = "Looks bad."
         self.rejects_models(d, "not evidence of real-world harm")

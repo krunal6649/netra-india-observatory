@@ -286,6 +286,10 @@ def check_directory(directory, india, errors):
         for law in x.get("laws", []):
             if law not in ins:
                 errors.append(f"directory {bid}: unknown instrument {law}")
+        # Optional: the part of each law that may apply to this body (must be one of its listed laws)
+        for law, sec in (x.get("law_sections") or {}).items():
+            if law not in x.get("laws", []) or not str(sec).strip():
+                errors.append(f"directory {bid}: law_sections {law} must be one of the body's laws, with text")
     for p in places:
         if not any(x.get("place") == p for x in bodies):
             errors.append(f"directory: no bodies listed for {p}")
