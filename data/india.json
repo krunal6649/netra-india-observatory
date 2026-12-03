@@ -844,11 +844,11 @@
       "domains": [
         "6.3"
       ],
-      "provisions": "Hybrid model: mandatory blanket licence for training, royalties on commercialisation",
-      "summary": "Proposes that developers may train on copyrighted works under a statutory licence, with government-set royalties collected centrally. Nasscom dissented in favour of a text-and-data-mining exception.",
-      "url": "https://www.storyboard18.com/digital/dpiit-releases-working-paper-on-copyright-and-ai-proposes-hybrid-licensing-model-85551.htm",
-      "verified": "partial",
-      "note": "Secondary reporting; paper itself not opened."
+      "provisions": "Hybrid model: mandatory blanket licence for lawfully accessed works used in training, with a statutory remuneration right; a central non-profit body collects royalties from AI developers, rates fixed by a government-appointed committee",
+      "summary": "Committee majority proposes a mandatory blanket licence for AI training on lawfully accessed copyrighted works, paid for through government-set royalties collected centrally; rights holders could not withhold works. It rejected a text-and-data-mining exception, with or without opt-out. Nasscom's submission of 17 August 2025 dissents in favour of a TDM exception with machine-readable opt-out. Part 2 (copyrightability of outputs) is left for later.",
+      "url": "https://www.dpiit.gov.in/static/uploads/2025/12/ff266bbeed10c48e3479c941484f3525.pdf",
+      "verified": "yes",
+      "note": "Checked 2026-12-03 against DPIIT's PDF (125 pages; 11,563,951 bytes; SHA-256 fc99f690c15f30394dec614558727e937c02e848d2e942f08db7699d775bb0e7). Page 1 is DPIIT's notice of 8 Dec 2025 (file P-24029/34/2025-IPR-VII) inviting comments within 30 days. Read: notice, contents, executive summary (pp. 7 to 10) including the Nasscom dissent. Not read: the body of the paper (pp. 11 to 125). The record describes a proposal only; it is not law."
     },
     {
       "id": "G-AIGG",
@@ -1074,7 +1074,7 @@
       "type": "Consultation paper",
       "force": "Proposal",
       "date": "2025-06-20",
-      "status": "Consultation; final guidelines not confirmed",
+      "status": "Consultation paper of 20.06.2025 (comments due 11.07.2025); final guidelines not found",
       "sectors": [
         "Securities markets"
       ],
@@ -1093,11 +1093,11 @@
         "7.3",
         "7.4"
       ],
-      "provisions": "Model governance, record-keeping, investor disclosure, testing, accountability",
-      "summary": "Proposes governance and disclosure duties for market participants using AI/ML in trading, advice and research.",
-      "url": "https://www.taxmann.com/post/blog/sebi-proposes-ai-ml-governance-framework-for-securities-markets",
-      "verified": "partial",
-      "note": "Secondary summary; whether final guidelines issued not confirmed."
+      "provisions": "Five areas: model governance, investor protection and disclosure, testing framework, fairness and bias, data privacy and cyber security; a tiered approach (para 6)",
+      "summary": "Proposes principles for market participants using AI/ML: internal oversight team and a senior officer, controls, logging and audit, client disclosure, testing, bias controls, and data security. Based on a SEBI working group's recommendations.",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jun-2025/1750415065695.pdf",
+      "verified": "yes",
+      "note": "Checked 2026-12-03 against SEBI's PDF (17 pages; 629,499 bytes; last-modified 20 Jun 2025; SHA-256 e9e889549b11fff95d10a50dfff546f02c72063220c3cdf7a2ba7991d85c1585). Read: paras 1 to 7 (sections 5 to 7 and the comment dates); annexures A and B and the tiered-approach text in para 6 were only partly read. Final guidelines: none found in a web search on 2026-12-03; press reports of Oct and Nov 2026 quote SEBI's chairman saying they will be issued soon. One vendor page claims an Aug 2026 circular; no official source seen, so it is not recorded. SEBI's own circulars list was not searched."
     },
     {
       "id": "G-ICMR",
@@ -1138,8 +1138,8 @@
       "issuer": "Telecommunication Engineering Centre (DoT)",
       "type": "Voluntary standard",
       "force": "Soft law",
-      "date": "2023",
-      "status": "Published (standard number to verify)",
+      "date": "2023-07",
+      "status": "Published (TEC 57050:2023, July 2023)",
       "sectors": [
         "Internet platforms & telecom",
         "AI development"
@@ -1157,10 +1157,10 @@
         "1.3"
       ],
       "provisions": "Procedures for fairness metrics and a combined fairness score",
-      "summary": "Lets developers and auditors assess and rate AI fairness for self-assessment or third-party assurance.",
-      "url": "https://opengovasia.com/india-advancing-responsible-ai/",
-      "verified": "partial",
-      "note": "Release date and standard number not stated in the source read."
+      "summary": "Voluntary standard with a three-step process (bias risk assessment, threshold setting for fairness metrics, bias testing) and a combined fairness score. Built for tabular data. A self-assessment tool that can also serve third-party assurance through an independent audit; not meant to be a mandatory regulatory tool.",
+      "url": "https://tec.gov.in/pdf/SDs/TEC%20Standard%20for%20fairness%20assessment%20and%20rating%20of%20AI%20systems%20Final%20v5%202023_07_04.pdf",
+      "verified": "yes",
+      "note": "Checked 2026-12-03 against TEC's PDF (55 pages; 1,752,746 bytes; SHA-256 3cbb187074c4cffd1de5bc2fbb5b81727d3c010d4bb83014483c42c953fa9ea0). Cover: Standard No. TEC 57050:2023; page 2: 'Release: July, 2023'. Read: cover, abstract and section 3.1 (scope). Not read: the assessment framework and report sections (pp. 32 to 50) and the annexes. TEC's AI fairness page gives 7 July 2023 as the launch date (seen only as a search result)."
     },
     {
       "id": "G-ECI-24",
@@ -1168,7 +1168,7 @@
       "issuer": "Election Commission of India",
       "type": "Advisory",
       "force": "Soft law (Model Code of Conduct)",
-      "date": "2024-05",
+      "date": "2024-05-06",
       "status": "Issued for 2024 general election",
       "sectors": [
         "Elections & democracy"
@@ -1183,11 +1183,11 @@
         "4.1",
         "3.1"
       ],
-      "provisions": "Model Code of Conduct; Article 324",
-      "summary": "Told parties not to use technological or AI-based tools that distort information or spread misinformation. No labelling duty.",
-      "url": "https://www.medianama.com/2025/10/223-eci-bans-ai-deepfakes-guidelines-bihar-assembly-elections-2025/",
-      "verified": "partial",
-      "note": "Described in MediaNama’s Oct 2025 report; original advisory not opened."
+      "provisions": "Letter No. 491/SM_SOP/2024/Communication; cites Model Code of Conduct para I(2), IT Act ss.66C and 66D, RP Act s.123(4), IPC ss.171G, 465, 469, 505, and Rule 3A of the IT Rules (Grievance Appellate Committee)",
+      "summary": "Letter to recognised parties: do not post deepfake audio or video or misinformation, take deepfakes down within 3 hours of notice and warn the person responsible, report unlawful content and fake accounts, and refrain from AI tools that distort information. No labelling duty seen.",
+      "url": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FztfbUTpXSxLP8g7dpVrk7%2FeVrNt%2BDLH%2BfDYj3Vx2GKWdqTwl8TJ87gdJ3xZOaDBMndOFtn933icz0MOeiesxvsQ%3D%3D",
+      "verified": "yes",
+      "note": "Checked 2026-12-03 against the Commission's letter dated 6 May 2024 (4 pages; 659,503 bytes; SHA-256 4dec2b24203a2fb7e34aad2dfd01f35878035dbede52080bb74b2336b2007492), linked from PIB release 2019760. Signed by Anuj Chandak, Joint Director; para 3 cites Delhi High Court WP(C)(PIL) 6186 of 2024. Read in full. 'Article 324' (previously listed) is not named in the letter. Whether parties complied, or any later ECI action on it, was not checked."
     },
     {
       "id": "G-ECI-25",
@@ -1195,7 +1195,7 @@
       "issuer": "Election Commission of India",
       "type": "Advisory / MCC directive",
       "force": "Soft law (Model Code of Conduct)",
-      "date": "2025-10",
+      "date": "2025-10-09",
       "status": "Issued for Bihar assembly elections and bye-elections",
       "sectors": [
         "Elections & democracy"
@@ -1212,10 +1212,10 @@
         "3.1"
       ],
       "provisions": "Labels: 'AI-Generated', 'Digitally Enhanced' or 'Synthetic Content'",
-      "summary": "Requires parties to label synthetic campaign content and warns against deepfakes; MCC violations invite action.",
-      "url": "https://www.medianama.com/2025/10/223-eci-bans-ai-deepfakes-guidelines-bihar-assembly-elections-2025/",
+      "summary": "Commission advised parties against misuse of AI tools to create deepfakes and said they shall take measures for prominent labelling of AI-generated or synthetic content; violations to be dealt with strictly.",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2176611",
       "verified": "partial",
-      "note": "Exact issue date not stated in the source; reported 10 Oct 2025."
+      "note": "PIB release 2176611 (9 Oct 2025) read on 2026-12-03; it is the Commission's own press release, not the advisory text, which was not opened. A later PIB release 2253528 (19 Apr 2026) repeats the labelling duty and adds disclosure of the originating entity and a 3-hour direction. News reports of a 24 Oct 2025 advisory (display size of the label, 3-hour takedown) rest on press only; no official document found, so none of it is recorded here. Stays partial until the advisory itself is seen."
     },
     {
       "id": "G-J-ANIL",
