@@ -1222,6 +1222,34 @@
       "note": "Checked 2026-12-03 against the Commission's letter dated 6 May 2024 (4 pages; 659,503 bytes; SHA-256 4dec2b24203a2fb7e34aad2dfd01f35878035dbede52080bb74b2336b2007492), linked from PIB release 2019760. Signed by Anuj Chandak, Joint Director; para 3 cites Delhi High Court WP(C)(PIL) 6186 of 2024. Read in full. 'Article 324' (previously listed) is not named in the letter. Whether parties complied, or any later ECI action on it, was not checked."
     },
     {
+      "id": "G-ECI-JAN25",
+      "title": "ECI advisory on labelling synthetic/AI-generated content used by political parties (16 January 2025)",
+      "issuer": "Election Commission of India",
+      "type": "Advisory",
+      "force": "Soft law (advisory)",
+      "date": "2025-01-16",
+      "status": "Issued 16 Jan 2025; the Commission 'advises' and 'urges' parties; no penalty stated",
+      "sectors": [
+        "Elections & democracy"
+      ],
+      "lifecycle": [
+        "Operate & monitor"
+      ],
+      "actors": [
+        "Political parties",
+        "Candidates"
+      ],
+      "domains": [
+        "4.1",
+        "3.1"
+      ],
+      "provisions": "Letter No. 491/Social media-SOP/2025/Communication. Para 4(a): label any image, video, audio or other material generated or significantly altered by AI with a notation such as 'AI-Generated', 'Digitally Enhanced' or 'Synthetic Content'. Para 4(b): disclaimers in campaign advertisements or promotional content wherever synthetic content is used. Para 2 recalls the guidelines of 6 May 2024 (G-ECI-24)",
+      "summary": "Advises all recognised parties, their leaders, candidates and star campaigners to prominently label AI-generated or synthetic campaign content and to add disclaimers to campaign advertisements. It is the first of the Commission's documents NETRA has seen that asks for labelling; the May 2024 letter (G-ECI-24) did not.",
+      "url": "https://www.newsonair.gov.in/eci-directs-political-parties-to-label-ai-generated-synthetic-content-in-campaigns",
+      "verified": "yes",
+      "note": "Checked on 2026-12-03 against a 2-page PDF supplied by the maintainer (587,964 bytes; SHA-256 58e2d61060a6ccaeed0ae11320240f5a9f0f1cc43762cebb71005d2a3a748ed1; a 'Microsoft: Print To PDF' copy created 16 Jan 2025, not a file hosted by the Commission that NETRA has seen). Letter dated 16 January 2025 to the presidents and general secretaries of all recognised national and state parties, signed by Anuj Chandak, Joint Director. Read in full. The letter does not mention Delhi or any election; press reports tie it to the Delhi Assembly election of February 2025. The url is All India Radio's report of it, not the letter, because no official link was found. The paragraph numbering in the letter repeats '4'. Not checked: whether parties complied or any action taken on it. The follow-up of 9 Oct 2025 (G-ECI-25) is a separate record."
+    },
+    {
       "id": "G-ECI-25",
       "title": "ECI directive on AI-generated campaign content (Bihar 2025)",
       "issuer": "Election Commission of India",
@@ -1247,7 +1275,7 @@
       "summary": "Commission advised parties against misuse of AI tools to create deepfakes and said they shall take measures for prominent labelling of AI-generated or synthetic content; violations to be dealt with strictly.",
       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2176611",
       "verified": "partial",
-      "note": "PIB release 2176611 (9 Oct 2025) read on 2026-12-03; it is the Commission's own press release, not the advisory text, which was not opened. A later PIB release 2253528 (19 Apr 2026) repeats the labelling duty and adds disclosure of the originating entity and a 3-hour direction. News reports of a 24 Oct 2025 advisory (display size of the label, 3-hour takedown) rest on press only; no official document found, so none of it is recorded here. Stays partial until the advisory itself is seen."
+      "note": "PIB release 2176611 (9 Oct 2025) read on 2026-12-03; it is the Commission's own press release, not the advisory text, which was not opened. A later PIB release 2253528 (19 Apr 2026) repeats the labelling duty and adds disclosure of the originating entity and a 3-hour direction. News reports of a 24 Oct 2025 advisory (display size of the label, 3-hour takedown) rest on press only; no official document found, so none of it is recorded here. The labelling wording ('AI-Generated', 'Digitally Enhanced', 'Synthetic Content') first appears in the Commission's letter of 16 January 2025 (G-ECI-JAN25, read in full), so the October 2025 release repeats it for Bihar. Stays partial until the October 2025 direction itself is seen."
     },
     {
       "id": "G-J-ANIL",

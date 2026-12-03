@@ -32,7 +32,7 @@ Each case is traced through NETRA, a 14-stage method, and says what is still unk
 
 ## At a glance
 
-| 23 | 34 | 18 | 28 | 391 | 12 |
+| 23 | 35 | 18 | 28 | 391 | 12 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | **Indian AI incidents** | **Laws, rules, advisories, court orders** | **Risks quoted from government frameworks** | **Measures** | **Bodies in the "Whom to approach" directory** | **AI model cards** |
 
@@ -60,7 +60,7 @@ Data updated 2026-12-03. Every record says whether a person has reviewed it.
 <td width="50%" valign="top">
 
 ### Explore
-- One searchable list of **Risks (18)**, **Incidents (23)**, **Laws (34)** and **Measures (28)**
+- One searchable list of **Risks (18)**, **Incidents (23)**, **Laws (35)** and **Measures (28)**
 - Filters, sort, a compact list or cards view, and links straight to each record
 - Incidents carry a state, year and review status
 
@@ -145,7 +145,7 @@ The one-page version is in [docs/framework.md](docs/framework.md).
 | Part | Review status |
 |---|---|
 | Incidents (23) | 22 reviewed by the maintainer, Krunal Maheshwari, on 2026-10-25; IN-INC-23 not yet reviewed |
-| Laws, rules, advisories, court orders (34) | 31 verified against official texts; 3 partly verified, each saying what is missing |
+| Laws, rules, advisories, court orders (35) | 32 verified against official texts; 3 partly verified, each saying what is missing |
 | Risks (18), measures (28) | Quoted or summarised from the cited instruments, with location |
 | Directory (391 bodies) | 32 official links checked by the maintainer |
 | AI model cards (12) | Unreviewed |
