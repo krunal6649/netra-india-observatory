@@ -3,6 +3,7 @@
 ## Unreleased
 
 - **G-ITR21 now links to MeitY's own copy (2026-12-03).** The url was an unopened copy on thc.nic.in; it now points to the MeitY-hosted consolidated IT Rules 2021, 'updated as on 10.02.2026'. The note records its hash, size and what was read (pages 1 to 3 and the last page). The rules on intermediary duties were not read in full, and the status stays 'partial' until the maintainer decides.
+- **ANI v OpenAI record checked against the judgment (2026-12-03).** G-J-ANI now links to the Delhi High Court judgment (135 pages, pronounced 24.07.2026) and is marked verified. The summary uses the court's wording (Section 52(1)(a)). The unconfirmed neutral citation 2026:DHC:5900 is no longer relied on.
 - **Daily check skips more foreign stories (2026-11-21).** Headlines about the UK ("united kingdom", England, London), SpaceX or Grok, and JPMorgan, Chase, Citi, Goldman or Wells Fargo no longer count as Indian just because an Indian outlet carried them (week of 2026-11-14 picked a UK Grok lawsuit and two US bank breaches).
 - **Daily check clears its own conflicts (2026-11-17).** When another change is merged first, a week's pull request can
   conflict (its page files are rebuilt from older code).
