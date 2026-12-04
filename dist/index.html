@@ -685,7 +685,7 @@ function dirSection(){
     '';
   return `<section class="sheet" id="directory" style="margin-top:18px">${H3('Whom to approach','Find the body that can act: pick a level, then an authority, then a body to see what it can do and how to reach it.')}
    <p class="callout" style="margin-top:12px"><b>Lost money to cyber fraud?</b> Call <b>1930</b> or report at cybercrime.gov.in first. Speed matters for freezing funds. NETRA is not a complaint service.</p>
-   <p class="note" style="margin-top:8px">What NETRA adds: AI-role analysis, evidence preservation, legal mapping and gaps, for lawyers, researchers and policymakers. Every entry is “to verify” until checked against an official source; ${DIR.bodies.filter(b=>b.verified==='yes').length} of ${DIR.bodies.length} are checked so far.</p>
+   <p class="note" style="margin-top:8px">What NETRA adds: AI-role analysis, evidence preservation, legal mapping and gaps, for lawyers, researchers and policymakers. Each authority below is marked “to verify” until its official website has been opened and checked; ${DIR.bodies.filter(b=>b.verified==='yes').length} of ${DIR.bodies.length} authorities are checked so far.</p>
    <div style="margin-top:14px">${dirCrumb()}${view}${legend}</div></section>`;
 }
 

@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Clearer wording in "Whom to approach": the line now says it counts authorities whose official website has been checked ("32 of 391 authorities"), so it is not read as a count of all entries on the site. No numbers changed.
 - **All 23 case assessments reviewed by the maintainer (2026-12-04).** First IN-INC-03, 06, 09, 10, 11, 12, 13, 14, 17, 18, 19, 21 and 23 (AI-role calls: 10 suspected, 3 not established), then the ten with a confirmed AI role (01, 02, 04, 05, 07, 08, 15, 16, 20, 22), whose calls are unchanged. The page now shows who reviewed an assessment and when. AI-assisted source checks on 2026-12-03 covered IN-INC-03, 09, 10, 12, 18 and 19 only; the rest rest on the maintainer's own check.
 - **Law chips are now links.** Wherever a law, rule or order appears as a chip (directory bodies, cases, models, risk areas), clicking it opens the source in a new window. The tooltip now also shows the provisions NETRA records for that law and says when the link is not fully checked. A directory body can carry an optional `law_sections` note (shown in brackets after the law name); it is filled only where the record supports it (so far U-PLATFORM: IT Rules 2021 rule 3(2); IT Amendment Rules 2026 rule 3(2)(a)-(b)). All other bodies show no section until one is checked.
 - Added `docs/authority-link-checklist.md`: the 59 priority directory bodies (6 Union, 53 in the six case states) with a blank for each official link. Nothing marked checked.
