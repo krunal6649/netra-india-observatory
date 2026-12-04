@@ -1996,7 +1996,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "confirmed",
@@ -2032,7 +2032,9 @@
             "basis": "NETRA's reading of facts the source describes: police say AI was used to put the actor's face onto another woman's video. The source does not use MITRE ATLAS terms. Tagging approved by the maintainer, Krunal Maheshwari, on 2026-11-01."
           }
         ],
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -2129,7 +2131,7 @@
         }
       ],
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "confirmed",
@@ -2165,7 +2167,9 @@
             "basis": "NETRA's reading of facts the source describes: the court order covers AI-manipulated images, voice and GIFs of the actor. The source does not use MITRE ATLAS terms. Tagging approved by the maintainer, Krunal Maheshwari, on 2026-11-01."
           }
         ],
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -2363,7 +2367,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "confirmed",
@@ -2398,7 +2402,9 @@
             "basis": "NETRA's reading of facts the source describes: the complaint recorded in the FIR says deepfake technology mimicked the cricketer's voice and gestures. The source does not use MITRE ATLAS terms. Tagging approved by the maintainer, Krunal Maheshwari, on 2026-11-01."
           }
         ],
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -2479,7 +2485,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "confirmed",
@@ -2506,7 +2512,9 @@
           "does_not_establish": "That the answer was false or unlawful, or that a formal notice was issued."
         },
         "failure_modes": "not yet assessed",
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -2704,7 +2712,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "confirmed",
@@ -2741,7 +2749,9 @@
             "basis": "NETRA's reading of facts the source describes: platforms offered AI voice models that clone the singer's voice. The source does not use MITRE ATLAS terms. Tagging approved by the maintainer, Krunal Maheshwari, on 2026-11-01."
           }
         ],
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -2836,7 +2846,7 @@
         }
       ],
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "confirmed",
@@ -2863,7 +2873,9 @@
           "does_not_establish": "Infringement, liability, or memorisation of ANI's content; the suit is not decided."
         },
         "failure_modes": "not yet assessed",
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -3636,7 +3648,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "confirmed",
@@ -3677,7 +3689,9 @@
             "basis": "NETRA's reading of the advisory, which says the agents 'exceeded their assigned task authorization'. The advisory does not use OWASP terms. Tagging approved by the maintainer, Krunal Maheshwari, on 2026-11-01."
           }
         ],
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -3770,7 +3784,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "confirmed",
@@ -3806,7 +3820,9 @@
             "basis": "NETRA's reading of facts the source describes: police say AI was used to fabricate explicit images and videos from real photos of the woman. The source does not use MITRE ATLAS terms. Tagging approved by the maintainer, Krunal Maheshwari, on 2026-11-01."
           }
         ],
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -4277,7 +4293,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "confirmed",
@@ -4305,7 +4321,9 @@
           "does_not_establish": "Any breach of Indian law, any formal notice or enforcement, the cause of the behaviour, or what data Grok was trained on."
         },
         "failure_modes": "not yet assessed",
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -4518,7 +4536,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "confirmed",
@@ -4553,7 +4571,9 @@
             "basis": "NETRA's reading of facts the source describes: PIB Fact Check called the altered video of the Army Chief an AI-generated deepfake. The source does not use MITRE ATLAS terms. Tagging approved by the maintainer, Krunal Maheshwari, on 2026-11-01."
           }
         ],
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {

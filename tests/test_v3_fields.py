@@ -48,14 +48,10 @@ class V3Fields(unittest.TestCase):
         self.assertIn("Kept in scope by the maintainer on 2026-11-01", basis)
 
     def test_assessments_review_state_and_only_approved_tags_are_set(self):
-        # Reviewed by the maintainer on 2026-12-04; the other ten (confirmed AI role) await review
-        reviewed = {f"IN-INC-{n:02d}" for n in (3, 6, 9, 10, 11, 12, 13, 14, 17, 18, 19, 21, 23)}
+        # All 23 assessments were reviewed by the maintainer on 2026-12-04
         for i in self.india["incidents"]:
             a = i["assessment"]
-            if i["id"] in reviewed:
-                self.assertEqual((a["review"], a["reviewed_by"], a["reviewed_on"]), ("human_reviewed", "Krunal Maheshwari (project owner)", "2026-12-04"))
-            else:
-                self.assertEqual(a["review"], "unreviewed")
+            self.assertEqual((a["review"], a["reviewed_by"], a["reviewed_on"]), ("human_reviewed", "Krunal Maheshwari (project owner)", "2026-12-04"))
             if i["id"] in DEEPFAKE_TAGGED:
                 self.assertEqual([(t["id"], t["name"]) for t in a["failure_modes"]], [("AML.T0088", "Generate Deepfakes")])
                 self.assertEqual(a["ai_role"]["value"], "confirmed")
@@ -83,7 +79,7 @@ class V3Fields(unittest.TestCase):
         self.rejects(d, "ai_role needs a basis")
 
     def test_assessment_cannot_be_marked_reviewed_without_reviewer(self):
-        d = copy.deepcopy(self.india); self.inc(d, "IN-INC-01")["assessment"]["review"] = "human_reviewed"
+        d = copy.deepcopy(self.india); a = self.inc(d, "IN-INC-01")["assessment"]; a.pop("reviewed_by"); a.pop("reviewed_on")
         self.rejects(d, "a reviewed assessment needs reviewed_by")
 
     def test_unknown_field_rejected(self):

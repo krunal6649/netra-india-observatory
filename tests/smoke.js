@@ -166,7 +166,7 @@ N.state.inc = 'IN-INC-01'; const v3 = N.page('analysis-dossiers');
 N.state.inc = 'IN-INC-14'; const v3r = N.page('analysis-dossiers');
 check(v3r.includes('reviewed by Krunal Maheshwari (project owner), 2026-12-04') && v3r.includes('Not established') && v3r.includes('About 346,000 files'), 'a reviewed case shows who reviewed its assessment and when');
 N.state.inc = 'IN-INC-01';
-check(v3.includes('Version 3 assessment') && v3.includes('not yet reviewed'), 'a case shows its Version 3 assessment, marked unreviewed');
+check(v3.includes('Version 3 assessment') && v3.includes('reviewed by Krunal Maheshwari (project owner), 2026-12-04'), 'a case shows its Version 3 assessment, with who reviewed it and when');
 N.state.inc = 'IN-INC-15';
 check(N.page('analysis-dossiers').includes('LLM06:2025 Excessive Agency') && N.page('analysis-dossiers').includes('does not use OWASP terms'), 'a tagged case shows its failure modes and the basis');
 N.state.inc = 'IN-INC-20';
