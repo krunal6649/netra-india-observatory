@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **13 case assessments reviewed by the maintainer (2026-12-04):** IN-INC-03, 06, 09, 10, 11, 12, 13, 14, 17, 18, 19, 21 and 23 (AI-role calls: 10 suspected, 3 not established). The page now shows who reviewed an assessment and when. The 10 cases with a confirmed AI role (01, 02, 04, 05, 07, 08, 15, 16, 20, 22) stay unreviewed. Source checks by an AI-assisted session covered IN-INC-03, 09, 10, 12, 18 and 19 on 2026-12-03; the rest rest on the maintainer's own check.
 - **Law chips are now links.** Wherever a law, rule or order appears as a chip (directory bodies, cases, models, risk areas), clicking it opens the source in a new window. The tooltip now also shows the provisions NETRA records for that law and says when the link is not fully checked. A directory body can carry an optional `law_sections` note (shown in brackets after the law name); it is filled only where the record supports it (so far U-PLATFORM: IT Rules 2021 rule 3(2); IT Amendment Rules 2026 rule 3(2)(a)-(b)). All other bodies show no section until one is checked.
 - Added `docs/authority-link-checklist.md`: the 59 priority directory bodies (6 Union, 53 in the six case states) with a blank for each official link. Nothing marked checked.
 - Added `docs/case-review-checklist.md`: a one-page-per-case checklist with source links for the maintainer's review of the 23 assessments, with the 2026-12-03 source check of IN-INC-03, 09, 10, 12, 18 and 19 recorded. No assessment was changed or marked reviewed.

@@ -162,8 +162,11 @@ N.state.dir = { level: 'union', place: null, body: null };
 check(N.page('home').includes('All levels'), 'after choosing a level, the trail starts with "All levels"');
 N.state.dir = { level: null, place: null, body: null };
 // Version 3: every case shows its assessment, marked unreviewed; the Crosswalk page lists both OWASP editions
-N.state.inc = 'IN-INC-14'; const v3 = N.page('analysis-dossiers');
-check(v3.includes('Version 3 assessment') && v3.includes('not yet reviewed') && v3.includes('Not established') && v3.includes('About 346,000 files'), 'a case shows its Version 3 assessment, marked unreviewed');
+N.state.inc = 'IN-INC-01'; const v3 = N.page('analysis-dossiers');
+N.state.inc = 'IN-INC-14'; const v3r = N.page('analysis-dossiers');
+check(v3r.includes('reviewed by Krunal Maheshwari (project owner), 2026-12-04') && v3r.includes('Not established') && v3r.includes('About 346,000 files'), 'a reviewed case shows who reviewed its assessment and when');
+N.state.inc = 'IN-INC-01';
+check(v3.includes('Version 3 assessment') && v3.includes('not yet reviewed'), 'a case shows its Version 3 assessment, marked unreviewed');
 N.state.inc = 'IN-INC-15';
 check(N.page('analysis-dossiers').includes('LLM06:2025 Excessive Agency') && N.page('analysis-dossiers').includes('does not use OWASP terms'), 'a tagged case shows its failure modes and the basis');
 N.state.inc = 'IN-INC-20';

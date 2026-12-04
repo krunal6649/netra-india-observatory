@@ -937,7 +937,7 @@ function assessBlock(i){
   const role = a.ai_role && a.ai_role!==NA ? a.ai_role : null;
   const scale = imp.scale && typeof imp.scale==='object' ? `${esc(imp.scale.value)} · <a href="${esc(imp.scale.source)}" target="_blank" rel="noopener">source</a>` : v(imp.scale);
   const tags = (list, f) => Array.isArray(list) ? (list.length ? list.map(f).join(' ') : '<span class="muted">none supported by a cited source</span>') : v(list);
-  return `<details class="callout" style="margin-top:16px"><summary><b>Version 3 assessment</b> <span class="vtag pending">${esc(a.review==='unreviewed'?'not yet reviewed':a.review)}</span></summary>
+  return `<details class="callout" style="margin-top:16px"><summary><b>Version 3 assessment</b> <span class="vtag ${a.review==='unreviewed'?'pending':'yes'}">${esc(a.review==='unreviewed'?'not yet reviewed':`reviewed by ${a.reviewed_by||'the maintainer'}, ${a.reviewed_on||''}`)}</span></summary>
    <p class="note" style="margin-top:6px">New in Version 3. These fields add detail and do not change the record above. Field meanings are on the <button type="button" class="linkbtn" data-go="about-crosswalk">Crosswalk</button> page.</p>
    <dl class="kv"><dt>AI’s role</dt><dd>${role?`<b>${esc(ROLE_WORD[role.value]||role.value)}</b> · ${esc(role.basis)}`:v(NA)}</dd>
     <dt>AI system</dt><dd>${v(sys.name)} · developer ${v(sys.developer)} · deployer ${v(sys.deployer)} · version ${v(sys.version)}</dd>
