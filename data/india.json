@@ -1996,7 +1996,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "confirmed",
@@ -2032,7 +2032,9 @@
             "basis": "NETRA's reading of facts the source describes: police say AI was used to put the actor's face onto another woman's video. The source does not use MITRE ATLAS terms. Tagging approved by the maintainer, Krunal Maheshwari, on 2026-11-01."
           }
         ],
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -2129,7 +2131,7 @@
         }
       ],
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "confirmed",
@@ -2165,7 +2167,9 @@
             "basis": "NETRA's reading of facts the source describes: the court order covers AI-manipulated images, voice and GIFs of the actor. The source does not use MITRE ATLAS terms. Tagging approved by the maintainer, Krunal Maheshwari, on 2026-11-01."
           }
         ],
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -2247,7 +2251,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "suspected",
@@ -2277,7 +2281,9 @@
           "does_not_establish": "That the video call used AI, or who was responsible."
         },
         "failure_modes": "not yet assessed",
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -2361,7 +2367,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "confirmed",
@@ -2396,7 +2402,9 @@
             "basis": "NETRA's reading of facts the source describes: the complaint recorded in the FIR says deepfake technology mimicked the cricketer's voice and gestures. The source does not use MITRE ATLAS terms. Tagging approved by the maintainer, Krunal Maheshwari, on 2026-11-01."
           }
         ],
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -2477,7 +2485,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "confirmed",
@@ -2504,7 +2512,9 @@
           "does_not_establish": "That the answer was false or unlawful, or that a formal notice was issued."
         },
         "failure_modes": "not yet assessed",
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -2589,7 +2599,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "suspected",
@@ -2616,7 +2626,9 @@
           "does_not_establish": "Who made the videos, any link to a party, or how far they spread."
         },
         "failure_modes": "not yet assessed",
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -2700,7 +2712,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "confirmed",
@@ -2737,7 +2749,9 @@
             "basis": "NETRA's reading of facts the source describes: platforms offered AI voice models that clone the singer's voice. The source does not use MITRE ATLAS terms. Tagging approved by the maintainer, Krunal Maheshwari, on 2026-11-01."
           }
         ],
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -2832,7 +2846,7 @@
         }
       ],
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "confirmed",
@@ -2859,7 +2873,9 @@
           "does_not_establish": "Infringement, liability, or memorisation of ANI's content; the suit is not decided."
         },
         "failure_modes": "not yet assessed",
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -2941,7 +2957,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "suspected",
@@ -2967,7 +2983,9 @@
           "does_not_establish": "That an AI tool was used, which tool, or by whom."
         },
         "failure_modes": "not yet assessed",
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -3044,7 +3062,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "suspected",
@@ -3070,7 +3088,9 @@
           "does_not_establish": "That AI was used, which tool, or by whom."
         },
         "failure_modes": "not yet assessed",
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -3152,7 +3172,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "not established",
@@ -3182,7 +3202,9 @@
           "does_not_establish": "That the system is AI, the overall error rate, or the final re-verification results."
         },
         "failure_modes": "not yet assessed",
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -3264,7 +3286,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "suspected",
@@ -3293,7 +3315,9 @@
           "does_not_establish": "That the video was AI-generated rather than edited footage, or the year of the transfers."
         },
         "failure_modes": "not yet assessed",
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -3380,7 +3404,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "suspected",
@@ -3407,7 +3431,9 @@
           "does_not_establish": "That the use is unlawful, that the petitioner's photo was processed, or which system is used."
         },
         "failure_modes": "not yet assessed",
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -3497,7 +3523,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "not established",
@@ -3526,7 +3552,9 @@
           "does_not_establish": "That anyone downloaded the files, how many people were affected, that the AI system caused the exposure, or whether CERT-In was told."
         },
         "failure_modes": "not yet assessed",
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -3620,7 +3648,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "confirmed",
@@ -3661,7 +3689,9 @@
             "basis": "NETRA's reading of the advisory, which says the agents 'exceeded their assigned task authorization'. The advisory does not use OWASP terms. Tagging approved by the maintainer, Krunal Maheshwari, on 2026-11-01."
           }
         ],
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -3754,7 +3784,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "confirmed",
@@ -3790,7 +3820,9 @@
             "basis": "NETRA's reading of facts the source describes: police say AI was used to fabricate explicit images and videos from real photos of the woman. The source does not use MITRE ATLAS terms. Tagging approved by the maintainer, Krunal Maheshwari, on 2026-11-01."
           }
         ],
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -3887,7 +3919,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "suspected",
@@ -3916,7 +3948,9 @@
           "does_not_establish": "An official failure rate, the share of denials caused by the face scan, or whether a manual fallback is used."
         },
         "failure_modes": "not yet assessed",
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -4005,7 +4039,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "suspected",
@@ -4032,7 +4066,9 @@
           "does_not_establish": "The overall error rate, the basis of the 97% accuracy claim, or the supplier. Some complaints involve forged plates, which is not an AI failure."
         },
         "failure_modes": "not yet assessed",
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -4136,7 +4172,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "suspected",
@@ -4166,7 +4202,9 @@
           "does_not_establish": "That AI produced the citations, or which tool did."
         },
         "failure_modes": "not yet assessed",
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -4255,7 +4293,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "confirmed",
@@ -4283,7 +4321,9 @@
           "does_not_establish": "Any breach of Indian law, any formal notice or enforcement, the cause of the behaviour, or what data Grok was trained on."
         },
         "failure_modes": "not yet assessed",
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -4373,7 +4413,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "not established",
@@ -4404,7 +4444,9 @@
           "does_not_establish": "That the system is AI, or whether the errors came from input data or automated inference."
         },
         "failure_modes": "not yet assessed",
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -4494,7 +4536,7 @@
       "reviewed_by": "Krunal Maheshwari (project owner)",
       "reviewed_on": "2026-10-25",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-11-01",
         "ai_role": {
           "value": "confirmed",
@@ -4529,7 +4571,9 @@
             "basis": "NETRA's reading of facts the source describes: PIB Fact Check called the altered video of the Army Chief an AI-generated deepfake. The source does not use MITRE ATLAS terms. Tagging approved by the maintainer, Krunal Maheshwari, on 2026-11-01."
           }
         ],
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     },
     {
@@ -4620,7 +4664,7 @@
       },
       "review": "unreviewed",
       "assessment": {
-        "review": "unreviewed",
+        "review": "human_reviewed",
         "assessed_on": "2026-12-03",
         "ai_role": {
           "value": "suspected",
@@ -4646,7 +4690,9 @@
           "does_not_establish": "Which AI tool was used, the man's identity, the exact date, the sections applied, the court outcome, or that AI use is confirmed by anything other than the alleged admission."
         },
         "failure_modes": "not yet assessed",
-        "crosswalk": "not yet assessed"
+        "crosswalk": "not yet assessed",
+        "reviewed_by": "Krunal Maheshwari (project owner)",
+        "reviewed_on": "2026-12-04"
       }
     }
   ],
