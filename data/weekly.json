@@ -8,22 +8,21 @@
   "weeks": [
     {
       "week_start": "2026-11-28",
-      "week_end": "2026-12-01",
-      "generated": "2026-12-02",
-      "news_ok": false,
+      "week_end": "2026-12-04",
+      "generated": "2026-12-05",
+      "news_ok": true,
       "sources": [
         {
           "name": "GDELT: AI news",
           "url": "https://api.gdeltproject.org/api/v2/doc/doc",
-          "status": "failed",
-          "items": 0,
-          "error": "HTTPError: HTTP Error 429: Too Many Requests"
+          "status": "ok",
+          "items": 250
         },
         {
           "name": "GDELT: cyber news",
           "url": "https://api.gdeltproject.org/api/v2/doc/doc",
           "status": "ok",
-          "items": 28
+          "items": 35
         },
         {
           "name": "Press Information Bureau: press releases (RSS, as listed)",
@@ -140,10 +139,20 @@
           "review": "unreviewed"
         }
       ],
-      "official": [],
+      "official": [
+        {
+          "kind": "CERT-In advisory",
+          "code": "CIAD-2026-0063",
+          "title": "CIAD-2026-0063 Advancing Cryptographic Security in the Era of Artificial Intelligence (AI) and Quantum Computing",
+          "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0063",
+          "date": "2026-12-04",
+          "note": "Official advisory whose text mentions AI. Not yet read or mapped by NETRA.",
+          "review": "unreviewed"
+        }
+      ],
       "notes": [
         "MITRE ATLAS release 2026.11: 85 case studies in total, 77 not yet in NETRA's model register.",
-        "The AI news search (GDELT) did not answer this week, so AI items may be missing. This does not mean nothing happened."
+        "Only 0 AI items met the selection rules this week; NETRA does not pad the list."
       ],
       "review": "unreviewed"
     },
