@@ -7,6 +7,331 @@
   },
   "weeks": [
     {
+      "week_start": "2026-12-26",
+      "week_end": "2026-12-31",
+      "generated": "2027-01-01",
+      "news_ok": true,
+      "sources": [
+        {
+          "name": "GDELT: AI news",
+          "url": "https://api.gdeltproject.org/api/v2/doc/doc",
+          "status": "ok",
+          "items": 250
+        },
+        {
+          "name": "GDELT: cyber news",
+          "url": "https://api.gdeltproject.org/api/v2/doc/doc",
+          "status": "ok",
+          "items": 212
+        },
+        {
+          "name": "Press Information Bureau: press releases (RSS, as listed)",
+          "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=2&Regid=3",
+          "status": "off",
+          "items": 0,
+          "error": "Exact address listed on PIB's own RSS page (pib.gov.in/ViewRss.aspx). That page is in Hindi, so the language of this feed is to confirm on the first workflow run. First workflow run on 2026-10-25: HTTP 403 (forbidden) from GitHub's servers. Switched off: NETRA does not work around a site that refuses automated access. PIB releases can still be added by hand."
+        },
+        {
+          "name": "Press Information Bureau: press releases (RSS, Lang=1)",
+          "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+          "status": "off",
+          "items": 0,
+          "error": "Same feed with Lang=1, tried in case it is the English edition. Not confirmed; if it fails or repeats the other feed, the run report says so and it can be switched off. First workflow run on 2026-10-25: HTTP 403 (forbidden) from GitHub's servers. Switched off: NETRA does not work around a site that refuses automated access. PIB releases can still be added by hand."
+        },
+        {
+          "name": "METR publications (RSS)",
+          "url": "https://metr.org/feed.xml",
+          "status": "ok",
+          "items": 0
+        },
+        {
+          "name": "MITRE ATLAS case studies (release 2026.12)",
+          "url": "https://raw.githubusercontent.com/mitre-atlas/atlas-data/main/dist/v6/ATLAS-latest.yaml",
+          "status": "ok",
+          "items": 0
+        },
+        {
+          "name": "CERT-In advisories (public list)",
+          "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADVLIST02&year=2026",
+          "status": "ok",
+          "items": 0
+        },
+        {
+          "name": "CERT-In guidelines (public list)",
+          "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=GUIDLNVIEW01",
+          "status": "ok",
+          "items": 0
+        }
+      ],
+      "top": [
+        {
+          "title": "RBI Asks Banks To Simulate Cyberattacks As AI-Powered Threats Mount: Report",
+          "summary": "2 reports from deccanchronicle.com, digit.in on 2026-12-30. NETRA's keyword match suggests risk area 4.2 (Cyberattacks, weapons development or use, and mass harm). Open the sources for the facts.",
+          "risk_areas": [
+            "4.2"
+          ],
+          "sources": [
+            {
+              "title": "RBI Asks Banks To Simulate Cyberattacks As AI-Powered Threats Mount: Report",
+              "url": "https://www.deccanchronicle.com/business/rbi-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-report-2018659",
+              "domain": "deccanchronicle.com",
+              "date": "2026-12-30",
+              "via": "GDELT"
+            },
+            {
+              "title": "Govt asks banks to simulate over 24 cyberattack scenarios amid rising AI powered threats: Report",
+              "url": "https://www.digit.in/news/general/govt-asks-banks-to-simulate-over-24-cyberattack-scenarios-amid-rising-ai-powered-threats-report.html",
+              "domain": "digit.in",
+              "date": "2026-12-30",
+              "via": "GDELT"
+            }
+          ],
+          "score": 4,
+          "auto_selected": true,
+          "review": "unreviewed",
+          "id": "W-2026-12-26-1"
+        },
+        {
+          "title": "AI-generated document errors come under Delhi court scrutiny",
+          "summary": "1 report from thehindu.com on 2026-12-31. NETRA's keyword match suggests risk area 7.3 (Lack of capability or robustness). Open the sources for the facts.",
+          "risk_areas": [
+            "7.3"
+          ],
+          "sources": [
+            {
+              "title": "AI-generated document errors come under Delhi court scrutiny",
+              "url": "https://www.thehindu.com/news/cities/Delhi/ai-generated-document-errors-come-under-delhi-courts-scrutiny/article71876935.ece",
+              "domain": "thehindu.com",
+              "date": "2026-12-31",
+              "via": "GDELT"
+            }
+          ],
+          "score": 3,
+          "auto_selected": true,
+          "review": "unreviewed",
+          "id": "W-2026-12-26-2"
+        }
+      ],
+      "cyber": [
+        {
+          "title": "SBI Data Breach: Records Of 4,280 Customers Found On Dark Web, Government Confirms",
+          "summary": "6 reports from dailypioneer.com, digit.in, gizbot.com, kashmirlife.net and others between 2026-12-29 and 2026-12-30. Cyber security item, listed separately and not counted as an AI incident.",
+          "risk_areas": [],
+          "sources": [
+            {
+              "title": "SBI Data Breach: Records Of 4,280 Customers Found On Dark Web, Government Confirms",
+              "url": "https://www.gizbot.com/news/sbi-data-breach-records-of-4-280-customers-found-on-dark-web-government-confirms-130733.html",
+              "domain": "gizbot.com",
+              "date": "2026-12-29",
+              "via": "GDELT"
+            },
+            {
+              "title": "SBI data breach: 3.75 lakh records reportedly leaked on dark web, govt confirms 4,280 customers were affected",
+              "url": "https://www.digit.in/news/general/sbi-data-breach-375-lakh-records-reportedly-leaked-on-dark-web-govt-confirms-4280-customers-were-affected.html",
+              "domain": "digit.in",
+              "date": "2026-12-29",
+              "via": "GDELT"
+            },
+            {
+              "title": "SBI Data Breach: 4,280 Customers Affected, Key Questions Remain Unanswered",
+              "url": "https://dailypioneer.com/business/sbi-data-breach-4280-customers-affected-govt-leaves-key-questions-unanswered",
+              "domain": "dailypioneer.com",
+              "date": "2026-12-29",
+              "via": "GDELT"
+            },
+            {
+              "title": "SBI Data Breach Affected 4,280 Customers, Centre Tells Lok Sabha",
+              "url": "https://kashmirlife.net/sbi-data-breach-affected-4280-customers-centre-tells-lok-sabha-467660/",
+              "domain": "kashmirlife.net",
+              "date": "2026-12-29",
+              "via": "GDELT"
+            },
+            {
+              "title": "Data of 4,280 SBI customers affected in dark web exposure: Government",
+              "url": "https://theshillongtimes.com/2026/12/30/data-of-4280-sbi-customers-affected-in-dark-web-exposure-government/",
+              "domain": "theshillongtimes.com",
+              "date": "2026-12-30",
+              "via": "GDELT"
+            },
+            {
+              "title": "Data of 4,280 SBI customers affected in dark web exposure: Govt",
+              "url": "https://www.morungexpress.com/data-of-4280-sbi-customers-affected-in-dark-web-exposure-govt",
+              "domain": "morungexpress.com",
+              "date": "2026-12-29",
+              "via": "GDELT"
+            }
+          ],
+          "score": 13,
+          "auto_selected": true,
+          "review": "unreviewed",
+          "id": "C-2026-12-26-1"
+        },
+        {
+          "title": "Website hacked for disrespecting Hindu deitie: Shah Rukh Khan Red Chillies faces cyberattack; King trailer vanishes",
+          "summary": "6 reports from filmfare.com, freepressjournal.in, livemint.com, moneycontrol.com and others on 2026-12-29. Cyber security item, listed separately and not counted as an AI incident.",
+          "risk_areas": [],
+          "sources": [
+            {
+              "title": "Website hacked for disrespecting Hindu deitie: Shah Rukh Khan Red Chillies faces cyberattack; King trailer vanishes",
+              "url": "https://www.livemint.com/entertainment/website-hacked-for-disrespecting-hindu-deities-shah-rukh-khans-red-chillies-faces-cyberattack-king-trailer-vanishes-11798542311071.html",
+              "domain": "livemint.com",
+              "date": "2026-12-29",
+              "via": "GDELT"
+            },
+            {
+              "title": "Shah Rukh Khan Red Chillies Entertainment Website Reportedly Hacked Amid Ongoing King Controversy",
+              "url": "https://www.filmfare.com/news/bollywood/shah-rukh-khans-red-chillies-entertainment-website-reportedly-hacked-amid-ongoing-king-controversy-87953.html",
+              "domain": "filmfare.com",
+              "date": "2026-12-29",
+              "via": "GDELT"
+            },
+            {
+              "title": "Red Chillies Website Offline Amid King Hacking Claims",
+              "url": "https://www.outlookindia.com/art-entertainment/king-actor-shah-rukh-khans-production-house-red-chillies-website-goes-offline-amid-hacking-claims",
+              "domain": "outlookindia.com",
+              "date": "2026-12-29",
+              "via": "GDELT"
+            },
+            {
+              "title": "Shah Rukh Khan Red Chillies Entertainment website allegedly hacked amid King controversy",
+              "url": "https://www.moneycontrol.com/entertainment/shah-rukh-khan-s-red-chillies-entertainment-website-allegedly-hacked-amid-king-controversy-article-14113005.html",
+              "domain": "moneycontrol.com",
+              "date": "2026-12-29",
+              "via": "GDELT"
+            },
+            {
+              "title": "Is Shah Rukh Khan Red Chillies Entertainment Website Hacked? Website Inaccessible",
+              "url": "https://www.oneindia.com/entertainment/is-shah-rukh-khans-red-chillies-entertainment-website-hacked-website-inaccessible-amid-king-trailer-8302945.html",
+              "domain": "oneindia.com",
+              "date": "2026-12-29",
+              "via": "GDELT"
+            },
+            {
+              "title": "Shah Rukh Khan Red Chillies Entertainment Hacked? Ghante Ka King Meme & Warning Surface Online Amid King Row",
+              "url": "https://www.freepressjournal.in/entertainment/shah-rukh-khans-red-chillies-entertainment-hacked-ghante-ka-king-meme-warning-surface-online-amid-king-row",
+              "domain": "freepressjournal.in",
+              "date": "2026-12-29",
+              "via": "GDELT"
+            }
+          ],
+          "score": 12,
+          "auto_selected": true,
+          "review": "unreviewed",
+          "id": "C-2026-12-26-2"
+        },
+        {
+          "title": "CERT-In warns of Apple vulnerability for second time in a week",
+          "summary": "5 reports from business-standard.com, freepressjournal.in, morungexpress.com, thehindu.com and others on 2026-12-28. Cyber security item, listed separately and not counted as an AI incident.",
+          "risk_areas": [],
+          "sources": [
+            {
+              "title": "CERT-In warns of Apple vulnerability for second time in a week",
+              "url": "https://www.thehindu.com/sci-tech/technology/cert-in-warns-of-apple-vulnerability-for-second-time-in-a-week/article71865753.ece",
+              "domain": "thehindu.com",
+              "date": "2026-12-28",
+              "via": "GDELT"
+            },
+            {
+              "title": "CERT-In issues second high-severity warning for Apple products in a week",
+              "url": "https://www.business-standard.com/technology/tech-news/cert-in-issues-second-high-severity-warning-for-apple-products-in-a-week-126122801200_1.html",
+              "domain": "business-standard.com",
+              "date": "2026-12-28",
+              "via": "GDELT"
+            },
+            {
+              "title": "CERT-In issues high-severity warning for Apple users, flags exploitation | MorungExpress",
+              "url": "https://www.morungexpress.com/cert-in-issues-high-severity-warning-for-apple-users-flags-exploitation",
+              "domain": "morungexpress.com",
+              "date": "2026-12-28",
+              "via": "GDELT"
+            },
+            {
+              "title": "India CERT-In Issues High-Severity Security Warning For iPhone, iPad & Mac Users: What You Need To Do Next",
+              "url": "https://www.freepressjournal.in/tech/indias-cert-in-issues-high-severity-security-warning-for-iphone-ipad-mac-users-heres-what-you-need-to-do-next",
+              "domain": "freepressjournal.in",
+              "date": "2026-12-28",
+              "via": "GDELT"
+            },
+            {
+              "title": "Apple flaw being actively exploited, says CERT-In; second high-severity alert in a week",
+              "url": "https://www.thehindubusinessline.com/info-tech/apple-flaw-being-actively-exploited-says-cert-in-second-high-severity-alert-in-a-week/article71864472.ece",
+              "domain": "thehindubusinessline.com",
+              "date": "2026-12-28",
+              "via": "GDELT"
+            }
+          ],
+          "score": 10,
+          "auto_selected": true,
+          "review": "unreviewed",
+          "id": "C-2026-12-26-3"
+        },
+        {
+          "title": "Vodafone data breach: Customer information accessed in cyberattack, company confirms",
+          "summary": "2 reports from businesstoday.in, dailypioneer.com between 2026-12-27 and 2026-12-28. Cyber security item, listed separately and not counted as an AI incident.",
+          "risk_areas": [],
+          "sources": [
+            {
+              "title": "Vodafone data breach: Customer information accessed in cyberattack, company confirms",
+              "url": "https://www.businesstoday.in/technology/news/story/vodafone-data-breach-customer-information-accessed-in-cyberattack-company-confirms-575891-2026-12-28",
+              "domain": "businesstoday.in",
+              "date": "2026-12-28",
+              "via": "GDELT"
+            },
+            {
+              "title": "Vodafone confirms cyberattack, hackers accessed customer data",
+              "url": "https://dailypioneer.com/technology/vodafone-confirms-cyberattack-says-hackers-accessed-limited-customer-data",
+              "domain": "dailypioneer.com",
+              "date": "2026-12-27",
+              "via": "GDELT"
+            }
+          ],
+          "score": 5,
+          "auto_selected": true,
+          "review": "unreviewed",
+          "id": "C-2026-12-26-4"
+        },
+        {
+          "title": "Vodafone reports cyberattack impact on digital activities",
+          "summary": "3 reports from ianslive.in, nextbigwhat.com, prokerala.com between 2026-12-27 and 2026-12-28. Cyber security item, listed separately and not counted as an AI incident.",
+          "risk_areas": [],
+          "sources": [
+            {
+              "title": "Vodafone reports cyberattack impact on digital activities",
+              "url": "https://nextbigwhat.com/vodafone-reports-cyberattack-impact-on-digital-activities/",
+              "domain": "nextbigwhat.com",
+              "date": "2026-12-28",
+              "via": "GDELT"
+            },
+            {
+              "title": "Vodafone reports cyberattack on customer records, fewer than 25,000 users affected",
+              "url": "https://ianslive.in/vodafone-reports-cyberattack-on-customer-records-fewer-than-25000-users-affected--20261227215749",
+              "domain": "ianslive.in",
+              "date": "2026-12-27",
+              "via": "GDELT"
+            },
+            {
+              "title": "Vodafone reports cyberattack on customer records, fewer than 25,000 users affected",
+              "url": "https://www.prokerala.com/news/articles/a1854256.html",
+              "domain": "prokerala.com",
+              "date": "2026-12-27",
+              "via": "GDELT"
+            }
+          ],
+          "score": 5,
+          "auto_selected": true,
+          "review": "unreviewed",
+          "id": "C-2026-12-26-5"
+        }
+      ],
+      "models": [],
+      "official": [],
+      "notes": [
+        "MITRE ATLAS release 2026.12: 85 case studies in total, 77 not yet in NETRA's model register.",
+        "Only 2 AI items met the selection rules this week; NETRA does not pad the list."
+      ],
+      "review": "unreviewed"
+    },
+    {
       "week_start": "2026-11-28",
       "week_end": "2026-12-01",
       "generated": "2026-12-02",
